@@ -12,54 +12,55 @@ This repository is a collection of configuration files, flight plans, and other 
 Gaming-Goodies/
 ├── MSFS2024/
 │   ├── Flight Controllers/
-│   │   └── WingFlex-DAP500.xml          # Fully mapped WingFlex DAP500 autopilot panel config
+│   │   └── WingFlex-DAP500.xml              # Fully mapped WingFlex DAP500 autopilot panel config
 │   └── Flight Plans/
-│       ├── Bushtrip-Impossible East Nepal.pln
-│       ├── Bushtrip-Impossible FarWest Nepal.pln
-│       ├── Bushtrip-Impossible West Nepal.pln
-│       ├── BushTrip-IFR Nepalgunj (VNNG)-4Stops-Surkhet-Nepalgunj (VNNG).pln
-│       ├── BushTrip-IFR Nepalgunj (VNNG)-5Stops-Dolpa-Nepalgunj (VNNG).pln
-│       ├── BushTrip-IFR Rajbiraj (VNRB) to Syangboche (VNSB).pln
-│       ├── IFR Bhairahawa (VNBW) to Tribhuvan Intl (VNKT).pln
-│       ├── IFR Bharatpur (VNBP) to Tribhuvan Intl (VNKT).pln
-│       ├── IFR Biratnagar (VNVT) to Tribhuvan Intl (VNKT).pln
-│       ├── IFR Dhangadhi (VNDH) to Nepalgunj (VNNG).pln
-│       ├── IFR Dolpa (VNDP) to Nepalgunj (VNNG).pln
-│       ├── IFR Gautam Buddha (VNBW) to Tribhuvan Intl (VNKT).pln
-│       ├── IFR Gautam Buddha Intl (VNBW) to Pokhara Intl (VNPR).pln
-│       ├── IFR Jomsom (VNJS) to Pokhara (VNPK).pln
-│       ├── IFR Jumla (VNJL) to Nepalgunj (VNNG).pln
-│       ├── IFR Lisbon (LPPT) to Porto (LPPR).pln
-│       ├── IFR Nepalgunj (VNNG) to Dhangadhi (VNDH).pln
-│       ├── IFR Nepalgunj (VNNG) to Dolpa (VNDP).pln
-│       ├── IFR Nepalgunj (VNNG) to Jumla (VNJL).pln
-│       ├── IFR Nepalgunj (VNNG) to Simikot (VNST).pln
-│       ├── IFR Nepalgunj (VNNG) to Surkhet (VNSK).pln
-│       ├── IFR Nepalgunj (VNNG) to Tribhuvan Intl (VNKT).pln
-│       ├── IFR Pokhara (VNPK) to Jomsom (VNJS).pln
-│       ├── IFR Pokhara (VNPK) to Tribhuvan Intl (VNKT).pln
-│       ├── IFR Pokhara Domestic (VNPK) to Tribhuvan International Airpor (VNKT).pln
-│       ├── IFR Pokhara Intl (VNPR) to Gautam Buddha Intl (VNBW).pln
-│       ├── IFR Pokhara Intl (VNPR) to Jomsom Airport (VNJS).pln
-│       ├── IFR Pokhara Intl (VNPR) to Tribhuvan International Airpor (VNKT).pln
-│       ├── IFR Porto (LPPR) to Lisbon (LPPT).pln
-│       ├── IFR Simara (VNSI) to Tribhuvan Intl (VNKT).pln
-│       ├── IFR Simikot (VNST) to Nepalgunj (VNNG).pln
-│       ├── IFR Simikot (VNST)- 2Stops-Nepalgunj (VNNG).pln
-│       ├── IFR Surkhet (VNSK) to Nepalgunj (VNNG).pln
-│       ├── IFR Tribhuvan International Airpor (VNKT) to Pokhara Intl (VNPR).pln
-│       ├── IFR Tribhuvan Intl (VNKT) to Bhairahawa (VNBW).pln
-│       ├── IFR Tribhuvan Intl (VNKT) to Bharatpur (VNBP).pln
-│       ├── IFR Tribhuvan Intl (VNKT) to Biratnagar (VNVT).pln
-│       ├── IFR Tribhuvan Intl (VNKT) to Gautam Buddha (VNBW).pln
-│       ├── IFR Tribhuvan Intl (VNKT) to Nepalgunj (VNNG).pln
-│       ├── IFR Tribhuvan Intl (VNKT) to Pokhara (VNPK).pln
-│       ├── IFR Tribhuvan Intl (VNKT) to Rumjatar (VNRT).pln
-│       ├── IFR Tribhuvan Intl (VNKT) to Simara (VNSI).pln
-│       ├── IFR Tribhuvan Intl (VNKT) to Tumlingtar (VNTR).pln
-│       ├── IFR Tumlingtar (VNTR) to Tribhuvan Intl (VNKT).pln
-│       ├── TIA TO INDIRA GANDHI INT.PLN
-│       └── VFR Jomsom Airport (VNJS) to Pokhara Intl (VNPR).pln
+│       ├── TIA TO INDIRA GANDHI INT.PLN     # Kathmandu → Delhi international route
+│       └── Nepal-Domestic/                  # 🇳🇵 Nepal domestic IFR, VFR & bush trip routes
+│           ├── Bushtrip-Impossible East Nepal.pln
+│           ├── Bushtrip-Impossible FarWest Nepal.pln
+│           ├── Bushtrip-Impossible West Nepal.pln
+│           ├── BushTrip-IFR Nepalgunj (VNNG)-4Stops-Surkhet-Nepalgunj (VNNG).pln
+│           ├── BushTrip-IFR Nepalgunj (VNNG)-5Stops-Dolpa-Nepalgunj (VNNG).pln
+│           ├── BushTrip-IFR Rajbiraj (VNRB) to Syangboche (VNSB).pln
+│           ├── IFR Bhairahawa (VNBW) to Tribhuvan Intl (VNKT).pln
+│           ├── IFR Bharatpur (VNBP) to Tribhuvan Intl (VNKT).pln
+│           ├── IFR Biratnagar (VNVT) to Tribhuvan Intl (VNKT).pln
+│           ├── IFR Dhangadhi (VNDH) to Nepalgunj (VNNG).pln
+│           ├── IFR Dolpa (VNDP) to Nepalgunj (VNNG).pln
+│           ├── IFR Gautam Buddha (VNBW) to Tribhuvan Intl (VNKT).pln
+│           ├── IFR Gautam Buddha Intl (VNBW) to Pokhara Intl (VNPR).pln
+│           ├── IFR Jomsom (VNJS) to Pokhara (VNPK).pln
+│           ├── IFR Jumla (VNJL) to Nepalgunj (VNNG).pln
+│           ├── IFR Lisbon (LPPT) to Porto (LPPR).pln
+│           ├── IFR Nepalgunj (VNNG) to Dhangadhi (VNDH).pln
+│           ├── IFR Nepalgunj (VNNG) to Dolpa (VNDP).pln
+│           ├── IFR Nepalgunj (VNNG) to Jumla (VNJL).pln
+│           ├── IFR Nepalgunj (VNNG) to Simikot (VNST).pln
+│           ├── IFR Nepalgunj (VNNG) to Surkhet (VNSK).pln
+│           ├── IFR Nepalgunj (VNNG) to Tribhuvan Intl (VNKT).pln
+│           ├── IFR Pokhara (VNPK) to Jomsom (VNJS).pln
+│           ├── IFR Pokhara (VNPK) to Tribhuvan Intl (VNKT).pln
+│           ├── IFR Pokhara Domestic (VNPK) to Tribhuvan International Airport (VNKT).pln
+│           ├── IFR Pokhara Intl (VNPR) to Gautam Buddha Intl (VNBW).pln
+│           ├── IFR Pokhara Intl (VNPR) to Jomsom Airport (VNJS).pln
+│           ├── IFR Pokhara Intl (VNPR) to Tribhuvan International Airport (VNKT).pln
+│           ├── IFR Porto (LPPR) to Lisbon (LPPT).pln
+│           ├── IFR Simara (VNSI) to Tribhuvan Intl (VNKT).pln
+│           ├── IFR Simikot (VNST) to Nepalgunj (VNNG).pln
+│           ├── IFR Simikot (VNST)-2Stops-Nepalgunj (VNNG).pln
+│           ├── IFR Surkhet (VNSK) to Nepalgunj (VNNG).pln
+│           ├── IFR Tribhuvan International Airport (VNKT) to Pokhara Intl (VNPR).pln
+│           ├── IFR Tribhuvan Intl (VNKT) to Bhairahawa (VNBW).pln
+│           ├── IFR Tribhuvan Intl (VNKT) to Bharatpur (VNBP).pln
+│           ├── IFR Tribhuvan Intl (VNKT) to Biratnagar (VNVT).pln
+│           ├── IFR Tribhuvan Intl (VNKT) to Gautam Buddha (VNBW).pln
+│           ├── IFR Tribhuvan Intl (VNKT) to Nepalgunj (VNNG).pln
+│           ├── IFR Tribhuvan Intl (VNKT) to Pokhara (VNPK).pln
+│           ├── IFR Tribhuvan Intl (VNKT) to Rumjatar (VNRT).pln
+│           ├── IFR Tribhuvan Intl (VNKT) to Simara (VNSI).pln
+│           ├── IFR Tribhuvan Intl (VNKT) to Tumlingtar (VNTR).pln
+│           ├── IFR Tumlingtar (VNTR) to Tribhuvan Intl (VNKT).pln
+│           └── VFR Jomsom Airport (VNJS) to Pokhara Intl (VNPR).pln
 └── README.md
 ```
 
