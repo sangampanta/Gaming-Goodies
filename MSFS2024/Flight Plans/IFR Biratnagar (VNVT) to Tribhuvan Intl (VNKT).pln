@@ -1,0 +1,65 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<SimBase.Document Type="AceXML" version="1,0">
+    <Descr>AceXML Document</Descr>
+    <FlightPlan.FlightPlan>
+        <Title>VNVT to VNKT</Title>
+        <FPType>IFR</FPType>
+        <RouteType>LowAlt</RouteType>
+        <CruisingAlt>10000</CruisingAlt>
+        <DepartureID>VNVT</DepartureID>
+        <DepartureLLA>N26° 29' 3.00",E87° 15' 51.99",+000236.00</DepartureLLA>
+        <DestinationID>VNKT</DestinationID>
+        <DestinationLLA>N27° 41' 49.78",E85° 21' 28.53",+004395.00</DestinationLLA>
+        <Descr>VNVT, VNKT</Descr>
+        <DepartureName>Biratnagar</DepartureName>
+        <DestinationName>Tribhuvan Intl</DestinationName>
+        <AppVersion>
+            <AppVersionMajor>11</AppVersionMajor>
+            <AppVersionBuild>282174</AppVersionBuild>
+        </AppVersion>
+        <ATCWaypoint id="VNVT">
+            <ATCWaypointType>Airport</ATCWaypointType>
+            <WorldPosition>N26° 29' 3.00",E87° 15' 51.99",+000236.00</WorldPosition>
+            <ICAO>
+                <ICAOIdent>VNVT</ICAOIdent>
+            </ICAO>
+        </ATCWaypoint>
+        <ATCWaypoint id="RW27">
+            <ATCWaypointType>User</ATCWaypointType>
+            <WorldPosition>N26° 28' 55.06",E87° 16' 16.33",+000236.00</WorldPosition>
+            <DepartureFP>LAUK1A</DepartureFP>
+            <RunwayNumberFP>27</RunwayNumberFP>
+        </ATCWaypoint>
+        <ATCWaypoint id="D272A">
+            <ATCWaypointType>Intersection</ATCWaypointType>
+            <WorldPosition>N26° 29' 0.09",E87° 13' 51.17",+000996.64</WorldPosition>
+            <DepartureFP>LAUK1A</DepartureFP>
+            <RunwayNumberFP>27</RunwayNumberFP>
+            <ICAO>
+                <ICAORegion>VN</ICAORegion>
+                <ICAOIdent>D272A</ICAOIdent>
+                <ICAOAirport>VNVT</ICAOAirport>
+            </ICAO>
+        </ATCWaypoint>
+        <ATCWaypoint id="LAUKI">
+            <ATCWaypointType>Intersection</ATCWaypointType>
+            <WorldPosition>N26° 39' 33.73",E87° 3' 5.09",+006013.35</WorldPosition>
+            <DepartureFP>LAUK1A</DepartureFP>
+            <RunwayNumberFP>27</RunwayNumberFP>
+            <ICAO>
+                <ICAORegion>VN</ICAORegion>
+                <ICAOIdent>LAUKI</ICAOIdent>
+                <ICAOAirport>VNVT</ICAOAirport>
+            </ICAO>
+        </ATCWaypoint>
+        <ATCWaypoint id="VNKT">
+            <ATCWaypointType>Airport</ATCWaypointType>
+            <WorldPosition>N27° 41' 46.00",E85° 21' 38.01",+004395.00</WorldPosition>
+            <ApproachTypeFP>RNAV</ApproachTypeFP>
+            <RunwayNumberFP>2</RunwayNumberFP>
+            <ICAO>
+                <ICAOIdent>VNKT</ICAOIdent>
+            </ICAO>
+        </ATCWaypoint>
+    </FlightPlan.FlightPlan>
+</SimBase.Document>

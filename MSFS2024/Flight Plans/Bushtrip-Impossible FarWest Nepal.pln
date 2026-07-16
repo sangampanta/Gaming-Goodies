@@ -1,0 +1,559 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<SimBase.Document Type="AceXML" version="1,0">
+    <Descr>AceXML Document</Descr>
+    <FlightPlan.FlightPlan>
+        <Title>VNNG to VNNG</Title>
+        <FPType>IFR</FPType>
+        <RouteType>LowAlt</RouteType>
+        <CruisingAlt>10000</CruisingAlt>
+        <DepartureID>VNNG</DepartureID>
+        <DepartureLLA>N28° 6' 7.66",E81° 40' 4.55",+000516.00</DepartureLLA>
+        <DestinationID>VNNG</DestinationID>
+        <DestinationLLA>N28° 6' 6.00",E81° 39' 59.00",+000516.00</DestinationLLA>
+        <Descr>VNNG, VNNG</Descr>
+        <DeparturePosition>PARKING 1</DeparturePosition>
+        <DepartureName>Nepalgunj</DepartureName>
+        <DestinationName>Nepalgunj</DestinationName>
+        <AppVersion>
+            <AppVersionMajor>11</AppVersionMajor>
+            <AppVersionBuild>282174</AppVersionBuild>
+        </AppVersion>
+        <ATCWaypoint id="VNNG">
+            <ATCWaypointType>Airport</ATCWaypointType>
+            <WorldPosition>N28° 6' 6.00",E81° 39' 59.00",+000516.00</WorldPosition>
+            <ICAO>
+                <ICAOIdent>VNNG</ICAOIdent>
+            </ICAO>
+        </ATCWaypoint>
+        <ATCWaypoint id="Nepalgunj">
+            <ATCWaypointType>User</ATCWaypointType>
+            <WorldPosition>N28° 6' 9.07",E81° 39' 33.38",+000641.54</WorldPosition>
+        </ATCWaypoint>
+        <ATCWaypoint id="NGJ">
+            <ATCWaypointType>VOR</ATCWaypointType>
+            <WorldPosition>N28° 6' 5.00",E81° 39' 3.00",+000790.69</WorldPosition>
+            <ICAO>
+                <ICAORegion>VN</ICAORegion>
+                <ICAOIdent>NGJ</ICAOIdent>
+            </ICAO>
+        </ATCWaypoint>
+        <ATCWaypoint id="WP1">
+            <ATCWaypointType>User</ATCWaypointType>
+            <WorldPosition>N28° 8' 2.63",E81° 33' 13.36",+002606.97</WorldPosition>
+        </ATCWaypoint>
+        <ATCWaypoint id="D324N">
+            <ATCWaypointType>Intersection</ATCWaypointType>
+            <WorldPosition>N28° 17' 28.35",E81° 29' 34.90",+005895.48</WorldPosition>
+            <ICAO>
+                <ICAORegion>VN</ICAORegion>
+                <ICAOIdent>D324N</ICAOIdent>
+                <ICAOAirport>VNNG</ICAOAirport>
+            </ICAO>
+        </ATCWaypoint>
+        <ATCWaypoint id="Rhinoceros">
+            <ATCWaypointType>User</ATCWaypointType>
+            <WorldPosition>N28° 24' 31.28",E81° 35' 3.44",+008714.83</WorldPosition>
+        </ATCWaypoint>
+        <ATCWaypoint id="WP2">
+            <ATCWaypointType>User</ATCWaypointType>
+            <WorldPosition>N28° 32' 29.04",E81° 37' 9.07",+010000.00</WorldPosition>
+        </ATCWaypoint>
+        <ATCWaypoint id="Surkhet">
+            <ATCWaypointType>User</ATCWaypointType>
+            <WorldPosition>N28° 34' 48.80",E81° 38' 2.68",+010000.00</WorldPosition>
+        </ATCWaypoint>
+        <ATCWaypoint id="VNSK">
+            <ATCWaypointType>Airport</ATCWaypointType>
+            <WorldPosition>N28° 35' 9.00",E81° 38' 7.00",+010000.00</WorldPosition>
+            <ICAO>
+                <ICAOIdent>VNSK</ICAOIdent>
+            </ICAO>
+        </ATCWaypoint>
+        <ATCWaypoint id="Manikapur">
+            <ATCWaypointType>User</ATCWaypointType>
+            <WorldPosition>N28° 33' 5.41",E81° 38' 8.59",+010000.00</WorldPosition>
+        </ATCWaypoint>
+        <ATCWaypoint id="WP3">
+            <ATCWaypointType>User</ATCWaypointType>
+            <WorldPosition>N28° 36' 6.68",E81° 44' 28.25",+010000.00</WorldPosition>
+        </ATCWaypoint>
+        <ATCWaypoint id="WP4">
+            <ATCWaypointType>User</ATCWaypointType>
+            <WorldPosition>N29° 7' 57.07",E81° 36' 40.53",+010000.00</WorldPosition>
+        </ATCWaypoint>
+        <ATCWaypoint id="Kalikot">
+            <ATCWaypointType>User</ATCWaypointType>
+            <WorldPosition>N29° 10' 8.42",E81° 34' 42.02",+010000.00</WorldPosition>
+        </ATCWaypoint>
+        <ATCWaypoint id="Kalikot">
+            <ATCWaypointType>User</ATCWaypointType>
+            <WorldPosition>N29° 10' 26.63",E81° 34' 25.84",+010000.00</WorldPosition>
+        </ATCWaypoint>
+        <ATCWaypoint id="WP5">
+            <ATCWaypointType>User</ATCWaypointType>
+            <WorldPosition>N29° 9' 24.65",E81° 35' 20.33",+010000.00</WorldPosition>
+        </ATCWaypoint>
+        <ATCWaypoint id="WP6">
+            <ATCWaypointType>User</ATCWaypointType>
+            <WorldPosition>N29° 8' 58.87",E81° 35' 34.23",+010000.00</WorldPosition>
+        </ATCWaypoint>
+        <ATCWaypoint id="WP7">
+            <ATCWaypointType>User</ATCWaypointType>
+            <WorldPosition>N29° 8' 53.75",E81° 35' 31.32",+010000.00</WorldPosition>
+        </ATCWaypoint>
+        <ATCWaypoint id="WP8">
+            <ATCWaypointType>User</ATCWaypointType>
+            <WorldPosition>N29° 7' 58.69",E81° 34' 33.07",+010000.00</WorldPosition>
+        </ATCWaypoint>
+        <ATCWaypoint id="WP9">
+            <ATCWaypointType>User</ATCWaypointType>
+            <WorldPosition>N29° 7' 2.55",E81° 33' 0.62",+010000.00</WorldPosition>
+        </ATCWaypoint>
+        <ATCWaypoint id="WP10">
+            <ATCWaypointType>User</ATCWaypointType>
+            <WorldPosition>N29° 5' 43.71",E81° 31' 23.61",+010000.00</WorldPosition>
+        </ATCWaypoint>
+        <ATCWaypoint id="WP11">
+            <ATCWaypointType>User</ATCWaypointType>
+            <WorldPosition>N29° 1' 23.35",E81° 25' 5.43",+010000.00</WorldPosition>
+        </ATCWaypoint>
+        <ATCWaypoint id="WP12">
+            <ATCWaypointType>User</ATCWaypointType>
+            <WorldPosition>N29° 2' 47.10",E81° 21' 16.14",+010000.00</WorldPosition>
+        </ATCWaypoint>
+        <ATCWaypoint id="Kamal Baza">
+            <ATCWaypointType>User</ATCWaypointType>
+            <WorldPosition>N29° 3' 6.27",E81° 20' 42.06",+010000.00</WorldPosition>
+        </ATCWaypoint>
+        <ATCWaypoint id="VNAC">
+            <ATCWaypointType>Airport</ATCWaypointType>
+            <WorldPosition>N29° 3' 11.03",E81° 20' 33.54",+010000.00</WorldPosition>
+            <ICAO>
+                <ICAOIdent>VNAC</ICAOIdent>
+            </ICAO>
+        </ATCWaypoint>
+        <ATCWaypoint id="Kamal Baza">
+            <ATCWaypointType>User</ATCWaypointType>
+            <WorldPosition>N29° 3' 15.74",E81° 20' 25.14",+010000.00</WorldPosition>
+        </ATCWaypoint>
+        <ATCWaypoint id="WP13">
+            <ATCWaypointType>User</ATCWaypointType>
+            <WorldPosition>N29° 10' 16.04",E81° 11' 19.67",+010000.00</WorldPosition>
+        </ATCWaypoint>
+        <ATCWaypoint id="WP14">
+            <ATCWaypointType>User</ATCWaypointType>
+            <WorldPosition>N29° 13' 47.92",E81° 12' 45.36",+010000.00</WorldPosition>
+        </ATCWaypoint>
+        <ATCWaypoint id="Sanfebagar">
+            <ATCWaypointType>User</ATCWaypointType>
+            <WorldPosition>N29° 14' 21.33",E81° 12' 58.90",+010000.00</WorldPosition>
+        </ATCWaypoint>
+        <ATCWaypoint id="VNSR">
+            <ATCWaypointType>Airport</ATCWaypointType>
+            <WorldPosition>N29° 14' 11.00",E81° 12' 58.00",+010000.00</WorldPosition>
+            <ICAO>
+                <ICAOIdent>VNSR</ICAOIdent>
+            </ICAO>
+        </ATCWaypoint>
+        <ATCWaypoint id="Sanfebagar">
+            <ATCWaypointType>User</ATCWaypointType>
+            <WorldPosition>N29° 14' 5.36",E81° 12' 52.56",+010000.00</WorldPosition>
+        </ATCWaypoint>
+        <ATCWaypoint id="WP15">
+            <ATCWaypointType>User</ATCWaypointType>
+            <WorldPosition>N29° 10' 21.17",E81° 11' 8.11",+010000.00</WorldPosition>
+        </ATCWaypoint>
+        <ATCWaypoint id="WP16">
+            <ATCWaypointType>User</ATCWaypointType>
+            <WorldPosition>N29° 13' 21.89",E80° 58' 18.40",+010000.00</WorldPosition>
+        </ATCWaypoint>
+        <ATCWaypoint id="Doti">
+            <ATCWaypointType>User</ATCWaypointType>
+            <WorldPosition>N29° 15' 38.15",E80° 56' 14.89",+010000.00</WorldPosition>
+        </ATCWaypoint>
+        <ATCWaypoint id="VNDT">
+            <ATCWaypointType>Airport</ATCWaypointType>
+            <WorldPosition>N29° 15' 47.00",E80° 56' 10.00",+010000.00</WorldPosition>
+            <ICAO>
+                <ICAOIdent>VNDT</ICAOIdent>
+            </ICAO>
+        </ATCWaypoint>
+        <ATCWaypoint id="Doti">
+            <ATCWaypointType>User</ATCWaypointType>
+            <WorldPosition>N29° 15' 48.63",E80° 56' 4.54",+010000.00</WorldPosition>
+        </ATCWaypoint>
+        <ATCWaypoint id="WP17">
+            <ATCWaypointType>User</ATCWaypointType>
+            <WorldPosition>N29° 16' 31.15",E80° 55' 33.39",+010000.00</WorldPosition>
+        </ATCWaypoint>
+        <ATCWaypoint id="WP18">
+            <ATCWaypointType>User</ATCWaypointType>
+            <WorldPosition>N29° 26' 30.62",E80° 31' 55.22",+010000.00</WorldPosition>
+        </ATCWaypoint>
+        <ATCWaypoint id="Baitadi">
+            <ATCWaypointType>User</ATCWaypointType>
+            <WorldPosition>N29° 27' 56.25",E80° 33' 2.54",+010000.00</WorldPosition>
+        </ATCWaypoint>
+        <ATCWaypoint id="VNBT">
+            <ATCWaypointType>Airport</ATCWaypointType>
+            <WorldPosition>N29° 27' 55.00",E80° 32' 56.99",+010000.00</WorldPosition>
+            <ICAO>
+                <ICAOIdent>VNBT</ICAOIdent>
+            </ICAO>
+        </ATCWaypoint>
+        <ATCWaypoint id="Baitadi">
+            <ATCWaypointType>User</ATCWaypointType>
+            <WorldPosition>N29° 27' 41.79",E80° 32' 50.92",+010000.00</WorldPosition>
+        </ATCWaypoint>
+        <ATCWaypoint id="WP19">
+            <ATCWaypointType>User</ATCWaypointType>
+            <WorldPosition>N29° 27' 26.56",E80° 32' 38.53",+010000.00</WorldPosition>
+        </ATCWaypoint>
+        <ATCWaypoint id="WP20">
+            <ATCWaypointType>User</ATCWaypointType>
+            <WorldPosition>N29° 26' 51.61",E80° 29' 13.61",+010000.00</WorldPosition>
+        </ATCWaypoint>
+        <ATCWaypoint id="Badari">
+            <ATCWaypointType>User</ATCWaypointType>
+            <WorldPosition>N29° 32' 7.37",E80° 17' 27.49",+010000.00</WorldPosition>
+        </ATCWaypoint>
+        <ATCWaypoint id="Pithogarh">
+            <ATCWaypointType>User</ATCWaypointType>
+            <WorldPosition>N29° 35' 20.22",E80° 14' 35.47",+010000.00</WorldPosition>
+        </ATCWaypoint>
+        <ATCWaypoint id="Pithogarh">
+            <ATCWaypointType>User</ATCWaypointType>
+            <WorldPosition>N29° 35' 53.66",E80° 14' 6.25",+010000.00</WorldPosition>
+        </ATCWaypoint>
+        <ATCWaypoint id="WP21">
+            <ATCWaypointType>User</ATCWaypointType>
+            <WorldPosition>N29° 34' 49.84",E80° 15' 2.25",+010000.00</WorldPosition>
+        </ATCWaypoint>
+        <ATCWaypoint id="WP22">
+            <ATCWaypointType>User</ATCWaypointType>
+            <WorldPosition>N29° 39' 24.37",E80° 31' 5.92",+010000.00</WorldPosition>
+        </ATCWaypoint>
+        <ATCWaypoint id="Darchula">
+            <ATCWaypointType>User</ATCWaypointType>
+            <WorldPosition>N29° 40' 3.64",E80° 32' 44.41",+010000.00</WorldPosition>
+        </ATCWaypoint>
+        <ATCWaypoint id="VNDL">
+            <ATCWaypointType>Airport</ATCWaypointType>
+            <WorldPosition>N29° 40' 6.93",E80° 32' 53.31",+010000.00</WorldPosition>
+            <ICAO>
+                <ICAOIdent>VNDL</ICAOIdent>
+            </ICAO>
+        </ATCWaypoint>
+        <ATCWaypoint id="Darchula">
+            <ATCWaypointType>User</ATCWaypointType>
+            <WorldPosition>N29° 40' 10.17",E80° 33' 2.18",+010000.00</WorldPosition>
+        </ATCWaypoint>
+        <ATCWaypoint id="WP23">
+            <ATCWaypointType>User</ATCWaypointType>
+            <WorldPosition>N29° 40' 50.28",E80° 34' 39.77",+010000.00</WorldPosition>
+        </ATCWaypoint>
+        <ATCWaypoint id="WP24">
+            <ATCWaypointType>User</ATCWaypointType>
+            <WorldPosition>N29° 40' 21.15",E80° 43' 41.89",+010000.00</WorldPosition>
+        </ATCWaypoint>
+        <ATCWaypoint id="WP25">
+            <ATCWaypointType>User</ATCWaypointType>
+            <WorldPosition>N29° 26' 29.01",E80° 54' 32.00",+010000.00</WorldPosition>
+        </ATCWaypoint>
+        <ATCWaypoint id="WP26">
+            <ATCWaypointType>User</ATCWaypointType>
+            <WorldPosition>N29° 31' 29.46",E81° 9' 5.31",+010000.00</WorldPosition>
+        </ATCWaypoint>
+        <ATCWaypoint id="Bajhang">
+            <ATCWaypointType>User</ATCWaypointType>
+            <WorldPosition>N29° 32' 12.47",E81° 10' 46.82",+010000.00</WorldPosition>
+        </ATCWaypoint>
+        <ATCWaypoint id="VNBG">
+            <ATCWaypointType>Airport</ATCWaypointType>
+            <WorldPosition>N29° 32' 18.00",E81° 11' 0.00",+010000.00</WorldPosition>
+            <ICAO>
+                <ICAOIdent>VNBG</ICAOIdent>
+            </ICAO>
+        </ATCWaypoint>
+        <ATCWaypoint id="Bajhang">
+            <ATCWaypointType>User</ATCWaypointType>
+            <WorldPosition>N29° 32' 23.09",E81° 11' 12.78",+010000.00</WorldPosition>
+        </ATCWaypoint>
+        <ATCWaypoint id="WP27">
+            <ATCWaypointType>User</ATCWaypointType>
+            <WorldPosition>N29° 34' 37.34",E81° 13' 54.49",+010000.00</WorldPosition>
+        </ATCWaypoint>
+        <ATCWaypoint id="WP28">
+            <ATCWaypointType>User</ATCWaypointType>
+            <WorldPosition>N29° 36' 50.61",E81° 21' 28.04",+010000.00</WorldPosition>
+        </ATCWaypoint>
+        <ATCWaypoint id="Denjugada">
+            <ATCWaypointType>User</ATCWaypointType>
+            <WorldPosition>N29° 27' 51.88",E81° 26' 40.27",+010000.00</WorldPosition>
+        </ATCWaypoint>
+        <ATCWaypoint id="Martadi">
+            <ATCWaypointType>User</ATCWaypointType>
+            <WorldPosition>N29° 27' 30.89",E81° 28' 44.19",+010000.00</WorldPosition>
+        </ATCWaypoint>
+        <ATCWaypoint id="WP29">
+            <ATCWaypointType>User</ATCWaypointType>
+            <WorldPosition>N29° 30' 14.17",E81° 39' 6.57",+010000.00</WorldPosition>
+        </ATCWaypoint>
+        <ATCWaypoint id="Bajura">
+            <ATCWaypointType>User</ATCWaypointType>
+            <WorldPosition>N29° 30' 10.80",E81° 39' 55.98",+010000.00</WorldPosition>
+        </ATCWaypoint>
+        <ATCWaypoint id="VNBR">
+            <ATCWaypointType>Airport</ATCWaypointType>
+            <WorldPosition>N29° 30' 13.00",E81° 40' 6.01",+010000.00</WorldPosition>
+            <ICAO>
+                <ICAOIdent>VNBR</ICAOIdent>
+            </ICAO>
+        </ATCWaypoint>
+        <ATCWaypoint id="Bajura">
+            <ATCWaypointType>User</ATCWaypointType>
+            <WorldPosition>N29° 30' 9.32",E81° 40' 16.44",+010000.00</WorldPosition>
+        </ATCWaypoint>
+        <ATCWaypoint id="WP30">
+            <ATCWaypointType>User</ATCWaypointType>
+            <WorldPosition>N29° 30' 5.83",E81° 41' 10.28",+010000.00</WorldPosition>
+        </ATCWaypoint>
+        <ATCWaypoint id="Thamlek">
+            <ATCWaypointType>User</ATCWaypointType>
+            <WorldPosition>N29° 31' 43.17",E81° 47' 39.93",+010000.00</WorldPosition>
+        </ATCWaypoint>
+        <ATCWaypoint id="WP31">
+            <ATCWaypointType>User</ATCWaypointType>
+            <WorldPosition>N29° 39' 37.65",E81° 45' 37.24",+010000.00</WorldPosition>
+        </ATCWaypoint>
+        <ATCWaypoint id="WP32">
+            <ATCWaypointType>User</ATCWaypointType>
+            <WorldPosition>N29° 46' 30.38",E81° 46' 27.53",+010000.00</WorldPosition>
+        </ATCWaypoint>
+        <ATCWaypoint id="Kharpel Vi">
+            <ATCWaypointType>User</ATCWaypointType>
+            <WorldPosition>N29° 55' 10.85",E81° 52' 37.80",+010000.00</WorldPosition>
+        </ATCWaypoint>
+        <ATCWaypoint id="WP33">
+            <ATCWaypointType>User</ATCWaypointType>
+            <WorldPosition>N29° 57' 57.92",E81° 50' 13.60",+010000.00</WorldPosition>
+        </ATCWaypoint>
+        <ATCWaypoint id="Simikot">
+            <ATCWaypointType>User</ATCWaypointType>
+            <WorldPosition>N29° 58' 16.32",E81° 48' 57.03",+010000.00</WorldPosition>
+        </ATCWaypoint>
+        <ATCWaypoint id="VNST">
+            <ATCWaypointType>Airport</ATCWaypointType>
+            <WorldPosition>N29° 58' 16.00",E81° 49' 7.99",+010000.00</WorldPosition>
+            <ICAO>
+                <ICAOIdent>VNST</ICAOIdent>
+            </ICAO>
+        </ATCWaypoint>
+        <ATCWaypoint id="Simikot">
+            <ATCWaypointType>User</ATCWaypointType>
+            <WorldPosition>N29° 58' 11.30",E81° 49' 20.62",+010000.00</WorldPosition>
+        </ATCWaypoint>
+        <ATCWaypoint id="Tarpa">
+            <ATCWaypointType>User</ATCWaypointType>
+            <WorldPosition>N29° 58' 1.80",E81° 50' 0.01",+010000.00</WorldPosition>
+        </ATCWaypoint>
+        <ATCWaypoint id="WP34">
+            <ATCWaypointType>User</ATCWaypointType>
+            <WorldPosition>N29° 55' 50.48",E81° 52' 9.62",+010000.00</WorldPosition>
+        </ATCWaypoint>
+        <ATCWaypoint id="WP35">
+            <ATCWaypointType>User</ATCWaypointType>
+            <WorldPosition>N29° 51' 26.88",E81° 52' 36.81",+010000.00</WorldPosition>
+        </ATCWaypoint>
+        <ATCWaypoint id="WP36">
+            <ATCWaypointType>User</ATCWaypointType>
+            <WorldPosition>N29° 32' 54.41",E82° 9' 35.41",+010000.00</WorldPosition>
+        </ATCWaypoint>
+        <ATCWaypoint id="Kalapalta">
+            <ATCWaypointType>User</ATCWaypointType>
+            <WorldPosition>N29° 31' 54.66",E82° 8' 46.38",+010000.00</WorldPosition>
+        </ATCWaypoint>
+        <ATCWaypoint id="Talchi">
+            <ATCWaypointType>User</ATCWaypointType>
+            <WorldPosition>N29° 31' 25.29",E82° 8' 47.40",+010000.00</WorldPosition>
+        </ATCWaypoint>
+        <ATCWaypoint id="VNJU">
+            <ATCWaypointType>Airport</ATCWaypointType>
+            <WorldPosition>N29° 31' 16.25",E82° 8' 48.03",+010000.00</WorldPosition>
+            <ICAO>
+                <ICAOIdent>VNJU</ICAOIdent>
+            </ICAO>
+        </ATCWaypoint>
+        <ATCWaypoint id="Talchi">
+            <ATCWaypointType>User</ATCWaypointType>
+            <WorldPosition>N29° 31' 6.77",E82° 8' 48.80",+010000.00</WorldPosition>
+        </ATCWaypoint>
+        <ATCWaypoint id="Pina">
+            <ATCWaypointType>User</ATCWaypointType>
+            <WorldPosition>N29° 29' 44.58",E82° 8' 54.35",+010000.00</WorldPosition>
+        </ATCWaypoint>
+        <ATCWaypoint id="WP37">
+            <ATCWaypointType>User</ATCWaypointType>
+            <WorldPosition>N29° 16' 14.44",E82° 6' 41.63",+010000.00</WorldPosition>
+        </ATCWaypoint>
+        <ATCWaypoint id="Thinke">
+            <ATCWaypointType>User</ATCWaypointType>
+            <WorldPosition>N29° 16' 28.99",E82° 9' 28.19",+010000.00</WorldPosition>
+        </ATCWaypoint>
+        <ATCWaypoint id="Jumla">
+            <ATCWaypointType>User</ATCWaypointType>
+            <WorldPosition>N29° 16' 27.74",E82° 11' 23.62",+010000.00</WorldPosition>
+        </ATCWaypoint>
+        <ATCWaypoint id="VNJL">
+            <ATCWaypointType>Airport</ATCWaypointType>
+            <WorldPosition>N29° 16' 26.00",E82° 11' 22.99",+010000.00</WorldPosition>
+            <ICAO>
+                <ICAOIdent>VNJL</ICAOIdent>
+            </ICAO>
+        </ATCWaypoint>
+        <ATCWaypoint id="Jumla">
+            <ATCWaypointType>User</ATCWaypointType>
+            <WorldPosition>N29° 16' 28.34",E82° 11' 48.62",+010000.00</WorldPosition>
+        </ATCWaypoint>
+        <ATCWaypoint id="WP38">
+            <ATCWaypointType>User</ATCWaypointType>
+            <WorldPosition>N29° 16' 28.99",E82° 13' 54.47",+010000.00</WorldPosition>
+        </ATCWaypoint>
+        <ATCWaypoint id="WP39">
+            <ATCWaypointType>User</ATCWaypointType>
+            <WorldPosition>N29° 4' 49.98",E82° 43' 12.39",+010000.00</WorldPosition>
+        </ATCWaypoint>
+        <ATCWaypoint id="WP40">
+            <ATCWaypointType>User</ATCWaypointType>
+            <WorldPosition>N29° 3' 34.20",E82° 44' 36.71",+010000.00</WorldPosition>
+        </ATCWaypoint>
+        <ATCWaypoint id="WP41">
+            <ATCWaypointType>User</ATCWaypointType>
+            <WorldPosition>N29° 3' 19.42",E82° 44' 53.57",+010000.00</WorldPosition>
+        </ATCWaypoint>
+        <ATCWaypoint id="WP42">
+            <ATCWaypointType>User</ATCWaypointType>
+            <WorldPosition>N29° 0' 57.41",E82° 48' 6.82",+010000.00</WorldPosition>
+        </ATCWaypoint>
+        <ATCWaypoint id="Dolpa">
+            <ATCWaypointType>User</ATCWaypointType>
+            <WorldPosition>N28° 59' 15.39",E82° 49' 2.19",+010000.00</WorldPosition>
+        </ATCWaypoint>
+        <ATCWaypoint id="Dolpa">
+            <ATCWaypointType>User</ATCWaypointType>
+            <WorldPosition>N28° 59' 3.43",E82° 49' 11.56",+010000.00</WorldPosition>
+        </ATCWaypoint>
+        <ATCWaypoint id="VNDP">
+            <ATCWaypointType>Airport</ATCWaypointType>
+            <WorldPosition>N28° 59' 9.00",E82° 49' 9.01",+010000.00</WorldPosition>
+            <ICAO>
+                <ICAOIdent>VNDP</ICAOIdent>
+            </ICAO>
+        </ATCWaypoint>
+        <ATCWaypoint id="Dolpa">
+            <ATCWaypointType>User</ATCWaypointType>
+            <WorldPosition>N28° 59' 16.03",E82° 49' 1.53",+010000.00</WorldPosition>
+        </ATCWaypoint>
+        <ATCWaypoint id="WP43">
+            <ATCWaypointType>User</ATCWaypointType>
+            <WorldPosition>N29° 1' 35.24",E82° 47' 39.96",+010000.00</WorldPosition>
+        </ATCWaypoint>
+        <ATCWaypoint id="Sarkiwada">
+            <ATCWaypointType>User</ATCWaypointType>
+            <WorldPosition>N29° 1' 39.56",E82° 47' 42.32",+010000.00</WorldPosition>
+        </ATCWaypoint>
+        <ATCWaypoint id="WP44">
+            <ATCWaypointType>User</ATCWaypointType>
+            <WorldPosition>N28° 59' 27.15",E82° 32' 38.23",+010000.00</WorldPosition>
+        </ATCWaypoint>
+        <ATCWaypoint id="Tribeni Na">
+            <ATCWaypointType>User</ATCWaypointType>
+            <WorldPosition>N28° 47' 41.07",E82° 21' 13.97",+010000.00</WorldPosition>
+        </ATCWaypoint>
+        <ATCWaypoint id="Aathbiskot">
+            <ATCWaypointType>User</ATCWaypointType>
+            <WorldPosition>N28° 44' 34.72",E82° 24' 19.37",+010000.00</WorldPosition>
+        </ATCWaypoint>
+        <ATCWaypoint id="VNSA">
+            <ATCWaypointType>Airport</ATCWaypointType>
+            <WorldPosition>N28° 38' 10.76",E82° 27' 0.26",+010000.00</WorldPosition>
+            <ICAO>
+                <ICAOIdent>VNSA</ICAOIdent>
+            </ICAO>
+        </ATCWaypoint>
+        <ATCWaypoint id="Salyan">
+            <ATCWaypointType>User</ATCWaypointType>
+            <WorldPosition>N28° 38' 19.42",E82° 26' 57.60",+010000.00</WorldPosition>
+        </ATCWaypoint>
+        <ATCWaypoint id="Garghat Ba">
+            <ATCWaypointType>User</ATCWaypointType>
+            <WorldPosition>N28° 36' 28.38",E82° 27' 33.83",+010000.00</WorldPosition>
+        </ATCWaypoint>
+        <ATCWaypoint id="Bijeshwori">
+            <ATCWaypointType>User</ATCWaypointType>
+            <WorldPosition>N28° 40' 32.44",E82° 13' 41.04",+010000.00</WorldPosition>
+        </ATCWaypoint>
+        <ATCWaypoint id="Chaurijhar">
+            <ATCWaypointType>User</ATCWaypointType>
+            <WorldPosition>N28° 37' 46.23",E82° 11' 44.58",+010000.00</WorldPosition>
+        </ATCWaypoint>
+        <ATCWaypoint id="VNCJ">
+            <ATCWaypointType>Airport</ATCWaypointType>
+            <WorldPosition>N28° 37' 38.43",E82° 11' 39.22",+010000.00</WorldPosition>
+            <ICAO>
+                <ICAOIdent>VNCJ</ICAOIdent>
+            </ICAO>
+        </ATCWaypoint>
+        <ATCWaypoint id="WP45">
+            <ATCWaypointType>User</ATCWaypointType>
+            <WorldPosition>N28° 36' 20.79",E82° 10' 45.89",+010000.00</WorldPosition>
+        </ATCWaypoint>
+        <ATCWaypoint id="WP46">
+            <ATCWaypointType>User</ATCWaypointType>
+            <WorldPosition>N28° 33' 42.87",E82° 1' 3.75",+010000.00</WorldPosition>
+        </ATCWaypoint>
+        <ATCWaypoint id="Beluwa">
+            <ATCWaypointType>User</ATCWaypointType>
+            <WorldPosition>N28° 10' 9.04",E82° 16' 14.65",+010000.00</WorldPosition>
+        </ATCWaypoint>
+        <ATCWaypoint id="Dang">
+            <ATCWaypointType>User</ATCWaypointType>
+            <WorldPosition>N28° 6' 51.54",E82° 17' 34.03",+010000.00</WorldPosition>
+        </ATCWaypoint>
+        <ATCWaypoint id="VNDG">
+            <ATCWaypointType>Airport</ATCWaypointType>
+            <WorldPosition>N28° 6' 44.00",E82° 17' 33.01",+010000.00</WorldPosition>
+            <ICAO>
+                <ICAOIdent>VNDG</ICAOIdent>
+            </ICAO>
+        </ATCWaypoint>
+        <ATCWaypoint id="Dang">
+            <ATCWaypointType>User</ATCWaypointType>
+            <WorldPosition>N28° 6' 29.14",E82° 17' 45.65",+010000.00</WorldPosition>
+        </ATCWaypoint>
+        <ATCWaypoint id="Kururiha">
+            <ATCWaypointType>User</ATCWaypointType>
+            <WorldPosition>N28° 4' 1.14",E82° 19' 5.27",+010000.00</WorldPosition>
+        </ATCWaypoint>
+        <ATCWaypoint id="FD26">
+            <ATCWaypointType>Intersection</ATCWaypointType>
+            <WorldPosition>N28° 7' 1.30",E81° 45' 45.13",+002227.21</WorldPosition>
+            <ICAO>
+                <ICAORegion>VN</ICAORegion>
+                <ICAOIdent>FD26</ICAOIdent>
+                <ICAOAirport>VNNG</ICAOAirport>
+            </ICAO>
+        </ATCWaypoint>
+        <ATCWaypoint id="WP47">
+            <ATCWaypointType>User</ATCWaypointType>
+            <WorldPosition>N28° 6' 16.91",E81° 40' 29.19",+000674.34</WorldPosition>
+        </ATCWaypoint>
+        <ATCWaypoint id="VNNG">
+            <ATCWaypointType>Airport</ATCWaypointType>
+            <WorldPosition>N28° 6' 6.00",E81° 39' 59.00",+000516.00</WorldPosition>
+            <ICAO>
+                <ICAOIdent>VNNG</ICAOIdent>
+            </ICAO>
+        </ATCWaypoint>
+    </FlightPlan.FlightPlan>
+</SimBase.Document>

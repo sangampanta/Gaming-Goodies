@@ -1,0 +1,200 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<SimBase.Document Type="AceXML" version="1,0">
+    <Descr>AceXML Document</Descr>
+    <FlightPlan.FlightPlan>
+        <Title>VNNG to VNNG</Title>
+        <FPType>VFR</FPType>
+        <RouteType>Direct</RouteType>
+        <CruisingAlt>10000</CruisingAlt>
+        <DepartureID>VNNG</DepartureID>
+        <DepartureLLA>N28° 6' 6.00",E81° 39' 59.00",+000518.00</DepartureLLA>
+        <DestinationID>VNNG</DestinationID>
+        <DestinationLLA>N28° 6' 6.00",E81° 39' 59.00",+000518.00</DestinationLLA>
+        <Descr>VNNG, VNNG</Descr>
+        <DepartureName>Nepalgunj</DepartureName>
+        <DestinationName>Nepalgunj</DestinationName>
+        <AppVersion>
+            <AppVersionMajor>11</AppVersionMajor>
+            <AppVersionBuild>282174</AppVersionBuild>
+        </AppVersion>
+        <ATCWaypoint id="VNNG">
+            <ATCWaypointType>Airport</ATCWaypointType>
+            <WorldPosition>N28° 6' 6.00",E81° 39' 59.00",+000518.00</WorldPosition>
+            <ICAO>
+                <ICAOIdent>VNNG</ICAOIdent>
+            </ICAO>
+        </ATCWaypoint>
+        <ATCWaypoint id="RW26">
+            <ATCWaypointType>User</ATCWaypointType>
+            <WorldPosition>N28° 6' 16.90",E81° 40' 28.61",+000674.88</WorldPosition>
+        </ATCWaypoint>
+        <ATCWaypoint id="RW263">
+            <ATCWaypointType>User</ATCWaypointType>
+            <WorldPosition>N28° 5' 48.42",E81° 37' 7.15",+001672.61</WorldPosition>
+        </ATCWaypoint>
+        <ATCWaypoint id="FD08">
+            <ATCWaypointType>Intersection</ATCWaypointType>
+            <WorldPosition>N28° 5' 36.72",E81° 35' 41.98",+002094.15</WorldPosition>
+            <ICAO>
+                <ICAORegion>VN</ICAORegion>
+                <ICAOIdent>FD08</ICAOIdent>
+                <ICAOAirport>VNNG</ICAOAirport>
+            </ICAO>
+        </ATCWaypoint>
+        <ATCWaypoint id="WP1">
+            <ATCWaypointType>User</ATCWaypointType>
+            <WorldPosition>N28° 17' 27.34",E81° 34' 22.11",+006052.81</WorldPosition>
+        </ATCWaypoint>
+        <ATCWaypoint id="VNSK">
+            <ATCWaypointType>Airport</ATCWaypointType>
+            <WorldPosition>N28° 35' 9.00",E81° 38' 7.00",+010000.00</WorldPosition>
+            <ICAO>
+                <ICAOIdent>VNSK</ICAOIdent>
+            </ICAO>
+        </ATCWaypoint>
+        <ATCWaypoint id="VNCJ">
+            <ATCWaypointType>Airport</ATCWaypointType>
+            <WorldPosition>N28° 37' 38.00",E82° 11' 36.01",+010000.00</WorldPosition>
+            <ICAO>
+                <ICAOIdent>VNCJ</ICAOIdent>
+            </ICAO>
+        </ATCWaypoint>
+        <ATCWaypoint id="WP2">
+            <ATCWaypointType>User</ATCWaypointType>
+            <WorldPosition>N28° 50' 31.08",E82° 23' 22.62",+010000.00</WorldPosition>
+        </ATCWaypoint>
+        <ATCWaypoint id="WP3">
+            <ATCWaypointType>User</ATCWaypointType>
+            <WorldPosition>N28° 52' 29.07",E82° 28' 58.81",+010000.00</WorldPosition>
+        </ATCWaypoint>
+        <ATCWaypoint id="WP4">
+            <ATCWaypointType>User</ATCWaypointType>
+            <WorldPosition>N28° 55' 46.00",E82° 30' 16.67",+010000.00</WorldPosition>
+        </ATCWaypoint>
+        <ATCWaypoint id="WP5">
+            <ATCWaypointType>User</ATCWaypointType>
+            <WorldPosition>N28° 57' 56.86",E82° 31' 16.05",+010000.00</WorldPosition>
+        </ATCWaypoint>
+        <ATCWaypoint id="WP6">
+            <ATCWaypointType>User</ATCWaypointType>
+            <WorldPosition>N28° 59' 42.82",E82° 33' 45.55",+010000.00</WorldPosition>
+        </ATCWaypoint>
+        <ATCWaypoint id="WP7">
+            <ATCWaypointType>User</ATCWaypointType>
+            <WorldPosition>N28° 59' 30.93",E82° 36' 18.81",+010000.00</WorldPosition>
+        </ATCWaypoint>
+        <ATCWaypoint id="WP8">
+            <ATCWaypointType>User</ATCWaypointType>
+            <WorldPosition>N28° 59' 37.42",E82° 39' 13.08",+010000.00</WorldPosition>
+        </ATCWaypoint>
+        <ATCWaypoint id="WP9">
+            <ATCWaypointType>User</ATCWaypointType>
+            <WorldPosition>N29° 0' 36.87",E82° 41' 52.52",+010000.00</WorldPosition>
+        </ATCWaypoint>
+        <ATCWaypoint id="WP10">
+            <ATCWaypointType>User</ATCWaypointType>
+            <WorldPosition>N29° 1' 24.43",E82° 44' 43.03",+010000.00</WorldPosition>
+        </ATCWaypoint>
+        <ATCWaypoint id="WP11">
+            <ATCWaypointType>User</ATCWaypointType>
+            <WorldPosition>N29° 1' 33.89",E82° 46' 25.03",+010000.00</WorldPosition>
+        </ATCWaypoint>
+        <ATCWaypoint id="IF16">
+            <ATCWaypointType>User</ATCWaypointType>
+            <WorldPosition>N29° 1' 47.57",E82° 47' 12.39",+010000.00</WorldPosition>
+        </ATCWaypoint>
+        <ATCWaypoint id="RW16">
+            <ATCWaypointType>User</ATCWaypointType>
+            <WorldPosition>N28° 59' 16.23",E82° 49' 3.05",+010000.00</WorldPosition>
+        </ATCWaypoint>
+        <ATCWaypoint id="VNDP">
+            <ATCWaypointType>Airport</ATCWaypointType>
+            <WorldPosition>N28° 59' 9.00",E82° 49' 9.01",+010000.00</WorldPosition>
+            <ICAO>
+                <ICAOIdent>VNDP</ICAOIdent>
+            </ICAO>
+        </ATCWaypoint>
+        <ATCWaypoint id="WP12">
+            <ATCWaypointType>User</ATCWaypointType>
+            <WorldPosition>N29° 1' 28.48",E82° 47' 16.40",+010000.00</WorldPosition>
+        </ATCWaypoint>
+        <ATCWaypoint id="WP13">
+            <ATCWaypointType>User</ATCWaypointType>
+            <WorldPosition>N29° 0' 18.50",E82° 41' 55.05",+010000.00</WorldPosition>
+        </ATCWaypoint>
+        <ATCWaypoint id="WP14">
+            <ATCWaypointType>User</ATCWaypointType>
+            <WorldPosition>N28° 58' 55.26",E82° 38' 11.03",+010000.00</WorldPosition>
+        </ATCWaypoint>
+        <ATCWaypoint id="WP15">
+            <ATCWaypointType>User</ATCWaypointType>
+            <WorldPosition>N28° 59' 17.42",E82° 33' 27.39",+010000.00</WorldPosition>
+        </ATCWaypoint>
+        <ATCWaypoint id="WP16">
+            <ATCWaypointType>User</ATCWaypointType>
+            <WorldPosition>N28° 52' 45.85",E82° 29' 25.15",+010000.00</WorldPosition>
+        </ATCWaypoint>
+        <ATCWaypoint id="WP17">
+            <ATCWaypointType>User</ATCWaypointType>
+            <WorldPosition>N28° 49' 20.71",E82° 22' 28.93",+010000.00</WorldPosition>
+        </ATCWaypoint>
+        <ATCWaypoint id="WP18">
+            <ATCWaypointType>User</ATCWaypointType>
+            <WorldPosition>N28° 38' 19.31",E82° 26' 58.07",+010000.00</WorldPosition>
+        </ATCWaypoint>
+        <ATCWaypoint id="WP19">
+            <ATCWaypointType>User</ATCWaypointType>
+            <WorldPosition>N28° 38' 1.92",E82° 27' 3.09",+010000.00</WorldPosition>
+        </ATCWaypoint>
+        <ATCWaypoint id="WP20">
+            <ATCWaypointType>User</ATCWaypointType>
+            <WorldPosition>N28° 39' 40.93",E82° 26' 32.33",+010000.00</WorldPosition>
+        </ATCWaypoint>
+        <ATCWaypoint id="WP21">
+            <ATCWaypointType>User</ATCWaypointType>
+            <WorldPosition>N28° 38' 41.28",E82° 23' 46.41",+010000.00</WorldPosition>
+        </ATCWaypoint>
+        <ATCWaypoint id="WP22">
+            <ATCWaypointType>User</ATCWaypointType>
+            <WorldPosition>N28° 34' 52.34",E82° 18' 37.42",+010000.00</WorldPosition>
+        </ATCWaypoint>
+        <ATCWaypoint id="WP23">
+            <ATCWaypointType>User</ATCWaypointType>
+            <WorldPosition>N28° 7' 15.76",E82° 32' 0.79",+010000.00</WorldPosition>
+        </ATCWaypoint>
+        <ATCWaypoint id="WP24">
+            <ATCWaypointType>User</ATCWaypointType>
+            <WorldPosition>N28° 2' 19.15",E82° 29' 17.65",+010000.00</WorldPosition>
+        </ATCWaypoint>
+        <ATCWaypoint id="WP25">
+            <ATCWaypointType>User</ATCWaypointType>
+            <WorldPosition>N27° 58' 50.73",E82° 27' 48.66",+010000.00</WorldPosition>
+        </ATCWaypoint>
+        <ATCWaypoint id="WP26">
+            <ATCWaypointType>User</ATCWaypointType>
+            <WorldPosition>N28° 0' 39.32",E82° 21' 21.17",+010000.00</WorldPosition>
+        </ATCWaypoint>
+        <ATCWaypoint id="WP27">
+            <ATCWaypointType>User</ATCWaypointType>
+            <WorldPosition>N28° 6' 29.97",E82° 17' 45.51",+010000.00</WorldPosition>
+        </ATCWaypoint>
+        <ATCWaypoint id="WP28">
+            <ATCWaypointType>User</ATCWaypointType>
+            <WorldPosition>N28° 2' 4.97",E82° 19' 15.57",+010000.00</WorldPosition>
+        </ATCWaypoint>
+        <ATCWaypoint id="WP29">
+            <ATCWaypointType>User</ATCWaypointType>
+            <WorldPosition>N28° 1' 50.78",E82° 12' 5.45",+010000.00</WorldPosition>
+        </ATCWaypoint>
+        <ATCWaypoint id="VNNG">
+            <ATCWaypointType>Airport</ATCWaypointType>
+            <WorldPosition>N28° 6' 6.00",E81° 39' 59.00",+000518.00</WorldPosition>
+            <SuffixFP>Y</SuffixFP>
+            <ApproachTypeFP>VORDME</ApproachTypeFP>
+            <RunwayNumberFP>26</RunwayNumberFP>
+            <ICAO>
+                <ICAOIdent>VNNG</ICAOIdent>
+            </ICAO>
+        </ATCWaypoint>
+    </FlightPlan.FlightPlan>
+</SimBase.Document>

@@ -1,0 +1,97 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<SimBase.Document Type="AceXML" version="1,0">
+    <Descr>AceXML Document</Descr>
+    <FlightPlan.FlightPlan>
+        <Title>VNKT to VNPK</Title>
+        <FPType>IFR</FPType>
+        <RouteType>LowAlt</RouteType>
+        <CruisingAlt>10000</CruisingAlt>
+        <DepartureID>VNKT</DepartureID>
+        <DepartureLLA>N27° 41' 49.78",E85° 21' 28.53",+004395.00</DepartureLLA>
+        <DestinationID>VNPK</DestinationID>
+        <DestinationLLA>N28° 12' 0.00",E83° 58' 54.00",+002696.00</DestinationLLA>
+        <Descr>VNKT, VNPK</Descr>
+        <DepartureName>Tribhuvan Intl</DepartureName>
+        <DestinationName>Pokhara</DestinationName>
+        <AppVersion>
+            <AppVersionMajor>11</AppVersionMajor>
+            <AppVersionBuild>282174</AppVersionBuild>
+        </AppVersion>
+        <ATCWaypoint id="VNKT">
+            <ATCWaypointType>Airport</ATCWaypointType>
+            <WorldPosition>N27° 41' 46.00",E85° 21' 38.01",+004395.00</WorldPosition>
+            <ICAO>
+                <ICAOIdent>VNKT</ICAOIdent>
+            </ICAO>
+        </ATCWaypoint>
+        <ATCWaypoint id="RW20">
+            <ATCWaypointType>User</ATCWaypointType>
+            <WorldPosition>N27° 42' 33.76",E85° 21' 53.96",+010000.00</WorldPosition>
+            <DepartureFP>DARK1A</DepartureFP>
+            <RunwayNumberFP>20</RunwayNumberFP>
+        </ATCWaypoint>
+        <ATCWaypoint id="KTM">
+            <ATCWaypointType>VOR</ATCWaypointType>
+            <WorldPosition>N27° 40' 25.00",E85° 20' 55.00",+010000.00</WorldPosition>
+            <DepartureFP>DARK1A</DepartureFP>
+            <RunwayNumberFP>20</RunwayNumberFP>
+            <ICAO>
+                <ICAORegion>VN</ICAORegion>
+                <ICAOIdent>KTM</ICAOIdent>
+            </ICAO>
+        </ATCWaypoint>
+        <ATCWaypoint id="D270D">
+            <ATCWaypointType>Intersection</ATCWaypointType>
+            <WorldPosition>N27° 40' 24.72",E85° 16' 26.71",+010000.00</WorldPosition>
+            <DepartureFP>DARK1A</DepartureFP>
+            <RunwayNumberFP>20</RunwayNumberFP>
+            <ICAO>
+                <ICAORegion>VN</ICAORegion>
+                <ICAOIdent>D270D</ICAOIdent>
+                <ICAOAirport>VNKT</ICAOAirport>
+            </ICAO>
+        </ATCWaypoint>
+        <ATCWaypoint id="DARKE">
+            <ATCWaypointType>Intersection</ATCWaypointType>
+            <WorldPosition>N27° 44' 41.00",E85° 6' 18.01",+010000.00</WorldPosition>
+            <DepartureFP>DARK1A</DepartureFP>
+            <RunwayNumberFP>20</RunwayNumberFP>
+            <ICAO>
+                <ICAORegion>VN</ICAORegion>
+                <ICAOIdent>DARKE</ICAOIdent>
+            </ICAO>
+        </ATCWaypoint>
+        <ATCWaypoint id="BIDUR">
+            <ATCWaypointType>Intersection</ATCWaypointType>
+            <WorldPosition>N27° 50' 10.00",E84° 54' 57.00",+010000.00</WorldPosition>
+            <ICAO>
+                <ICAORegion>VN</ICAORegion>
+                <ICAOIdent>BIDUR</ICAOIdent>
+                <ICAOAirport>VNKT</ICAOAirport>
+            </ICAO>
+        </ATCWaypoint>
+        <ATCWaypoint id="MANKA">
+            <ATCWaypointType>Intersection</ATCWaypointType>
+            <WorldPosition>N28° 0' 28.00",E84° 29' 6.99",+010000.00</WorldPosition>
+            <ICAO>
+                <ICAORegion>VN</ICAORegion>
+                <ICAOIdent>MANKA</ICAOIdent>
+            </ICAO>
+        </ATCWaypoint>
+        <ATCWaypoint id="RW223">
+            <ATCWaypointType>User</ATCWaypointType>
+            <WorldPosition>N28° 14' 39.73",E84° 1' 21.19",+010000.00</WorldPosition>
+        </ATCWaypoint>
+        <ATCWaypoint id="RW22">
+            <ATCWaypointType>User</ATCWaypointType>
+            <WorldPosition>N28° 12' 21.30",E83° 59' 10.56",+010000.00</WorldPosition>
+        </ATCWaypoint>
+        <ATCWaypoint id="VNPK">
+            <ATCWaypointType>Airport</ATCWaypointType>
+            <WorldPosition>N28° 11' 56.84",E83° 58' 42.85",+002696.00</WorldPosition>
+            <ICAO>
+                <ICAOIdent>VNPK</ICAOIdent>
+            </ICAO>
+        </ATCWaypoint>
+    </FlightPlan.FlightPlan>
+</SimBase.Document>

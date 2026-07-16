@@ -1,0 +1,150 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<SimBase.Document Type="AceXML" version="1,0">
+    <Descr>AceXML Document</Descr>
+    <FlightPlan.FlightPlan>
+        <Title>VNPK to VNKT</Title>
+        <FPType>IFR</FPType>
+        <RouteType>LowAlt</RouteType>
+        <CruisingAlt>10000</CruisingAlt>
+        <DepartureID>VNPK</DepartureID>
+        <DepartureLLA>N28° 11' 56.16",E83° 58' 40.90",+002682.00</DepartureLLA>
+        <DestinationID>VNKT</DestinationID>
+        <DestinationLLA>N27° 41' 50.46",E85° 21' 34.30",+004328.00</DestinationLLA>
+        <Descr>VNPK, VNKT created by Little Navmap 2.8.12</Descr>
+        <DeparturePosition>PARKING 1</DeparturePosition>
+        <DepartureName>Pokhara</DepartureName>
+        <DestinationName>Tribhuvan International Airport</DestinationName>
+        <AppVersion>
+            <AppVersionMajor>11</AppVersionMajor>
+            <AppVersionBuild>282174</AppVersionBuild>
+        </AppVersion>
+        <ATCWaypoint id="VNPK">
+            <ATCWaypointType>Airport</ATCWaypointType>
+            <WorldPosition>N28° 11' 56.84",E83° 58' 42.85",+002682.00</WorldPosition>
+            <ICAO>
+                <ICAOIdent>VNPK</ICAOIdent>
+            </ICAO>
+        </ATCWaypoint>
+        <ATCWaypoint id="RW22">
+            <ATCWaypointType>User</ATCWaypointType>
+            <WorldPosition>N28° 12' 21.30",E83° 59' 10.51",+002871.51</WorldPosition>
+            <ICAO>
+                <ICAOIdent>RW22</ICAOIdent>
+            </ICAO>
+        </ATCWaypoint>
+        <ATCWaypoint id="WP1">
+            <ATCWaypointType>User</ATCWaypointType>
+            <WorldPosition>N28° 12' 56.53",E83° 59' 43.33",+003121.70</WorldPosition>
+            <ICAO>
+                <ICAOIdent>WP1</ICAOIdent>
+            </ICAO>
+        </ATCWaypoint>
+        <ATCWaypoint id="WP2">
+            <ATCWaypointType>User</ATCWaypointType>
+            <WorldPosition>N28° 12' 31.20",E84° 2' 39.14",+003983.42</WorldPosition>
+            <ICAO>
+                <ICAOIdent>WP2</ICAOIdent>
+            </ICAO>
+        </ATCWaypoint>
+        <ATCWaypoint id="MANKA">
+            <ATCWaypointType>Intersection</ATCWaypointType>
+            <WorldPosition>N28° 0' 28.00",E84° 29' 6.94",+010000.00</WorldPosition>
+            <ICAO>
+                <ICAORegion>VN</ICAORegion>
+                <ICAOIdent>MANKA</ICAOIdent>
+            </ICAO>
+        </ATCWaypoint>
+        <ATCWaypoint id="BIDUR">
+            <ATCWaypointType>Intersection</ATCWaypointType>
+            <WorldPosition>N27° 50' 9.99",E84° 54' 57.00",+010000.00</WorldPosition>
+            <ICAO>
+                <ICAORegion>VN</ICAORegion>
+                <ICAOIdent>BIDUR</ICAOIdent>
+                <ICAOAirport>VNKT</ICAOAirport>
+            </ICAO>
+        </ATCWaypoint>
+        <ATCWaypoint id="GAJUR">
+            <ATCWaypointType>Intersection</ATCWaypointType>
+            <WorldPosition>N27° 45' 21.00",E85° 3' 46.10",+010000.00</WorldPosition>
+            <ICAO>
+                <ICAORegion>VN</ICAORegion>
+                <ICAOIdent>GAJUR</ICAOIdent>
+                <ICAOAirport>VNKT</ICAOAirport>
+            </ICAO>
+        </ATCWaypoint>
+        <ATCWaypoint id="DARKE">
+            <ATCWaypointType>Intersection</ATCWaypointType>
+            <WorldPosition>N27° 44' 40.99",E85° 6' 17.93",+010000.00</WorldPosition>
+            <ICAO>
+                <ICAORegion>VN</ICAORegion>
+                <ICAOIdent>DARKE</ICAOIdent>
+            </ICAO>
+        </ATCWaypoint>
+        <ATCWaypoint id="D288J">
+            <ATCWaypointType>Intersection</ATCWaypointType>
+            <WorldPosition>N27° 43' 32.66",E85° 10' 12.82",+009719.53</WorldPosition>
+            <ICAO>
+                <ICAORegion>VN</ICAORegion>
+                <ICAOIdent>D288J</ICAOIdent>
+                <ICAOAirport>VNKT</ICAOAirport>
+            </ICAO>
+        </ATCWaypoint>
+        <ATCWaypoint id="KT914">
+            <ATCWaypointType>Intersection</ATCWaypointType>
+            <WorldPosition>N27° 42' 1.25",E85° 13' 20.79",+008668.84</WorldPosition>
+            <ICAO>
+                <ICAORegion>VN</ICAORegion>
+                <ICAOIdent>KT914</ICAOIdent>
+                <ICAOAirport>VNKT</ICAOAirport>
+            </ICAO>
+        </ATCWaypoint>
+        <ATCWaypoint id="KTC24">
+            <ATCWaypointType>Intersection</ATCWaypointType>
+            <WorldPosition>N27° 40' 3.00",E85° 14' 43.52",+007899.03</WorldPosition>
+            <ICAO>
+                <ICAORegion>VN</ICAORegion>
+                <ICAOIdent>KTC24</ICAOIdent>
+                <ICAOAirport>VNKT</ICAOAirport>
+            </ICAO>
+        </ATCWaypoint>
+        <ATCWaypoint id="40VO2">
+            <ATCWaypointType>Intersection</ATCWaypointType>
+            <WorldPosition>N27° 36' 41.91",E85° 19' 13.59",+006169.50</WorldPosition>
+            <ICAO>
+                <ICAORegion>VN</ICAORegion>
+                <ICAOIdent>40VO2</ICAOIdent>
+                <ICAOAirport>VNKT</ICAOAirport>
+            </ICAO>
+        </ATCWaypoint>
+        <ATCWaypoint id="30VOR">
+            <ATCWaypointType>Intersection</ATCWaypointType>
+            <WorldPosition>N27° 37' 37.68",E85° 19' 38.94",+005836.79</WorldPosition>
+            <ICAO>
+                <ICAORegion>VN</ICAORegion>
+                <ICAOIdent>30VOR</ICAOIdent>
+                <ICAOAirport>VNKT</ICAOAirport>
+            </ICAO>
+        </ATCWaypoint>
+        <ATCWaypoint id="RW023">
+            <ATCWaypointType>User</ATCWaypointType>
+            <WorldPosition>N27° 38' 14.99",E85° 19' 56.30",+005613.49</WorldPosition>
+            <ICAO>
+                <ICAOIdent>RW023</ICAOIdent>
+            </ICAO>
+        </ATCWaypoint>
+        <ATCWaypoint id="RW02">
+            <ATCWaypointType>User</ATCWaypointType>
+            <WorldPosition>N27° 41' 1.95",E85° 21' 12.19",+004617.46</WorldPosition>
+            <ICAO>
+                <ICAOIdent>RW02</ICAOIdent>
+            </ICAO>
+        </ATCWaypoint>
+        <ATCWaypoint id="VNKT">
+            <ATCWaypointType>Airport</ATCWaypointType>
+            <WorldPosition>N27° 41' 46.00",E85° 21' 38.01",+004328.00</WorldPosition>
+            <ICAO>
+                <ICAOIdent>VNKT</ICAOIdent>
+            </ICAO>
+        </ATCWaypoint>
+    </FlightPlan.FlightPlan>
+</SimBase.Document>

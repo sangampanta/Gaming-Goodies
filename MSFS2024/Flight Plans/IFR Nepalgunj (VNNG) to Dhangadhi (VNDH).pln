@@ -1,0 +1,68 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<SimBase.Document Type="AceXML" version="1,0">
+    <Descr>AceXML Document</Descr>
+    <FlightPlan.FlightPlan>
+        <Title>VNNG to VNDH</Title>
+        <FPType>IFR</FPType>
+        <RouteType>LowAlt</RouteType>
+        <CruisingAlt>10000</CruisingAlt>
+        <DepartureID>VNNG</DepartureID>
+        <DepartureLLA>N28° 6' 6.00",E81° 39' 59.00",+000518.00</DepartureLLA>
+        <DestinationID>VNDH</DestinationID>
+        <DestinationLLA>N28° 45' 12.00",E80° 34' 55.01",+000577.00</DestinationLLA>
+        <Descr>VNNG, VNDH</Descr>
+        <DepartureName>Nepalgunj</DepartureName>
+        <DestinationName>Dhangadhi</DestinationName>
+        <AppVersion>
+            <AppVersionMajor>11</AppVersionMajor>
+            <AppVersionBuild>282174</AppVersionBuild>
+        </AppVersion>
+        <ATCWaypoint id="VNNG">
+            <ATCWaypointType>Airport</ATCWaypointType>
+            <WorldPosition>N28° 6' 6.00",E81° 39' 59.00",+000518.00</WorldPosition>
+            <ICAO>
+                <ICAOIdent>VNNG</ICAOIdent>
+            </ICAO>
+        </ATCWaypoint>
+        <ATCWaypoint id="RW26">
+            <ATCWaypointType>User</ATCWaypointType>
+            <WorldPosition>N28° 6' 16.90",E81° 40' 28.61",+000518.00</WorldPosition>
+        </ATCWaypoint>
+        <ATCWaypoint id="RW263">
+            <ATCWaypointType>User</ATCWaypointType>
+            <WorldPosition>N28° 5' 48.42",E81° 37' 7.15",+001612.69</WorldPosition>
+        </ATCWaypoint>
+        <ATCWaypoint id="D324N">
+            <ATCWaypointType>Intersection</ATCWaypointType>
+            <WorldPosition>N28° 17' 28.35",E81° 29' 34.90",+006513.94</WorldPosition>
+            <ICAO>
+                <ICAORegion>VN</ICAORegion>
+                <ICAOIdent>D324N</ICAOIdent>
+                <ICAOAirport>VNNG</ICAOAirport>
+            </ICAO>
+        </ATCWaypoint>
+        <ATCWaypoint id="WP1">
+            <ATCWaypointType>User</ATCWaypointType>
+            <WorldPosition>N28° 43' 51.37",E80° 55' 9.91",+006785.07</WorldPosition>
+        </ATCWaypoint>
+        <ATCWaypoint id="WP2">
+            <ATCWaypointType>User</ATCWaypointType>
+            <WorldPosition>N28° 45' 16.98",E80° 46' 7.35",+003882.30</WorldPosition>
+        </ATCWaypoint>
+        <ATCWaypoint id="RW273">
+            <ATCWaypointType>User</ATCWaypointType>
+            <WorldPosition>N28° 45' 23.13",E80° 38' 49.54",+001577.00</WorldPosition>
+        </ATCWaypoint>
+        <ATCWaypoint id="RW27">
+            <ATCWaypointType>User</ATCWaypointType>
+            <WorldPosition>N28° 45' 19.90",E80° 35' 24.23",+000577.00</WorldPosition>
+        </ATCWaypoint>
+        <ATCWaypoint id="VNDH">
+            <ATCWaypointType>Airport</ATCWaypointType>
+            <WorldPosition>N28° 45' 16.00",E80° 34' 58.99",+000577.00</WorldPosition>
+            <ICAO>
+                <ICAOIdent>VNDH</ICAOIdent>
+            </ICAO>
+        </ATCWaypoint>
+    </FlightPlan.FlightPlan>
+</SimBase.Document>

@@ -1,0 +1,86 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<SimBase.Document Type="AceXML" version="1,0">
+    <Descr>AceXML Document</Descr>
+    <FlightPlan.FlightPlan>
+        <Title>VNBW to VNPR</Title>
+        <FPType>IFR</FPType>
+        <RouteType>LowAlt</RouteType>
+        <CruisingAlt>7000</CruisingAlt>
+        <DepartureID>VNBW</DepartureID>
+        <DepartureLLA>N27° 30' 26.27",E83° 24' 55.79",+000343.00</DepartureLLA>
+        <DestinationID>VNPR</DestinationID>
+        <DestinationLLA>N28° 11' 1.60",E84° 0' 53.61",+002636.00</DestinationLLA>
+        <Descr>VNBW, VNPR created by Little Navmap 3.0.9</Descr>
+        <DeparturePosition>GATE 3</DeparturePosition>
+        <DepartureName>Gautam Buddha Intl</DepartureName>
+        <DestinationName>Pokhara Intl</DestinationName>
+        <AppVersion>
+            <AppVersionMajor>11</AppVersionMajor>
+            <AppVersionBuild>282174</AppVersionBuild>
+        </AppVersion>
+        <ATCWaypoint id="VNBW">
+            <ATCWaypointType>Airport</ATCWaypointType>
+            <WorldPosition>N27° 30' 26.00",E83° 25' 4.91",+000343.00</WorldPosition>
+            <ICAO>
+                <ICAOIdent>VNBW</ICAOIdent>
+            </ICAO>
+        </ATCWaypoint>
+        <ATCWaypoint id="RW10">
+            <ATCWaypointType>User</ATCWaypointType>
+            <WorldPosition>N27° 30' 24.72",E83° 23' 44.71",+007000.00</WorldPosition>
+            <DepartureFP>BONP1C</DepartureFP>
+            <RunwayNumberFP>10</RunwayNumberFP>
+            <ICAO>
+                <ICAOIdent>RW10</ICAOIdent>
+            </ICAO>
+        </ATCWaypoint>
+        <ATCWaypoint id="DER10">
+            <ATCWaypointType>Intersection</ATCWaypointType>
+            <WorldPosition>N27° 30' 9.71",E83° 25' 32.92",+007000.00</WorldPosition>
+            <DepartureFP>BONP1C</DepartureFP>
+            <RunwayNumberFP>10</RunwayNumberFP>
+            <ICAO>
+                <ICAORegion>VN</ICAORegion>
+                <ICAOIdent>DER10</ICAOIdent>
+                <ICAOAirport>VNBW</ICAOAirport>
+            </ICAO>
+        </ATCWaypoint>
+        <ATCWaypoint id="BWA2">
+            <ATCWaypointType>User</ATCWaypointType>
+            <WorldPosition>N27° 29' 42.57",E83° 28' 35.87",+007000.00</WorldPosition>
+            <DepartureFP>BONP1C</DepartureFP>
+            <RunwayNumberFP>10</RunwayNumberFP>
+            <ICAO>
+                <ICAORegion>VN</ICAORegion>
+                <ICAOIdent>BWA2</ICAOIdent>
+            </ICAO>
+        </ATCWaypoint>
+        <ATCWaypoint id="BONPA">
+            <ATCWaypointType>Intersection</ATCWaypointType>
+            <WorldPosition>N27° 35' 58.99",E83° 59' 33.96",+007000.00</WorldPosition>
+            <DepartureFP>BONP1C</DepartureFP>
+            <RunwayNumberFP>10</RunwayNumberFP>
+            <ICAO>
+                <ICAORegion>VN</ICAORegion>
+                <ICAOIdent>BONPA</ICAOIdent>
+                <ICAOAirport>VNBW</ICAOAirport>
+            </ICAO>
+        </ATCWaypoint>
+        <ATCWaypoint id="DUMRE">
+            <ATCWaypointType>User</ATCWaypointType>
+            <WorldPosition>N27° 57' 52.88",E84° 24' 38.70",+007000.00</WorldPosition>
+            <ICAO>
+                <ICAOIdent>DUMRE</ICAOIdent>
+            </ICAO>
+        </ATCWaypoint>
+        <ATCWaypoint id="VNPR">
+            <ATCWaypointType>Airport</ATCWaypointType>
+            <WorldPosition>N28° 11' 1.60",E84° 0' 53.61",+002636.00</WorldPosition>
+            <ApproachTypeFP>ILS</ApproachTypeFP>
+            <RunwayNumberFP>30</RunwayNumberFP>
+            <ICAO>
+                <ICAOIdent>VNPR</ICAOIdent>
+            </ICAO>
+        </ATCWaypoint>
+    </FlightPlan.FlightPlan>
+</SimBase.Document>

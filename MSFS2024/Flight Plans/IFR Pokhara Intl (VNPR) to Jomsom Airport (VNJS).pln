@@ -1,0 +1,197 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<SimBase.Document Type="AceXML" version="1,0">
+    <Descr>AceXML Document</Descr>
+    <FlightPlan.FlightPlan>
+        <Title>VNPR to VNJS</Title>
+        <FPType>IFR</FPType>
+        <RouteType>LowAlt</RouteType>
+        <CruisingAlt>12000</CruisingAlt>
+        <DepartureID>VNPR</DepartureID>
+        <DepartureLLA>N28° 11' 12.61",E84° 0' 56.91",+002636.00</DepartureLLA>
+        <DestinationID>VNJS</DestinationID>
+        <DestinationLLA>N28° 46' 52.77",E83° 43' 27.17",+008999.00</DestinationLLA>
+        <Descr>VNPR, VNJS created by Little Navmap 3.0.9</Descr>
+        <DeparturePosition>PARKING 9</DeparturePosition>
+        <DepartureName>Pokhara Intl</DepartureName>
+        <DestinationName>Jomsom Airport</DestinationName>
+        <AppVersion>
+            <AppVersionMajor>11</AppVersionMajor>
+            <AppVersionBuild>282174</AppVersionBuild>
+        </AppVersion>
+        <ATCWaypoint id="VNPR">
+            <ATCWaypointType>Airport</ATCWaypointType>
+            <WorldPosition>N28° 11' 1.60",E84° 0' 53.61",+002636.00</WorldPosition>
+            <ICAO>
+                <ICAOIdent>VNPR</ICAOIdent>
+            </ICAO>
+        </ATCWaypoint>
+        <ATCWaypoint id="RW123">
+            <ATCWaypointType>User</ATCWaypointType>
+            <WorldPosition>N28° 10' 1.70",E84° 3' 16.55",+003583.10</WorldPosition>
+            <ICAO>
+                <ICAOIdent>RW123</ICAOIdent>
+            </ICAO>
+        </ATCWaypoint>
+        <ATCWaypoint id="RW043">
+            <ATCWaypointType>User</ATCWaypointType>
+            <WorldPosition>N28° 14' 3.70",E84° 0' 47.13",+005033.53</WorldPosition>
+            <ICAO>
+                <ICAOIdent>RW043</ICAOIdent>
+            </ICAO>
+        </ATCWaypoint>
+        <ATCWaypoint id="WP1">
+            <ATCWaypointType>User</ATCWaypointType>
+            <WorldPosition>N28° 17' 11.56",E83° 55' 42.95",+006756.23</WorldPosition>
+            <ICAO>
+                <ICAOIdent>WP1</ICAOIdent>
+            </ICAO>
+        </ATCWaypoint>
+        <ATCWaypoint id="WP2">
+            <ATCWaypointType>User</ATCWaypointType>
+            <WorldPosition>N28° 17' 6.12",E83° 53' 58.06",+007243.35</WorldPosition>
+            <ICAO>
+                <ICAOIdent>WP2</ICAOIdent>
+            </ICAO>
+        </ATCWaypoint>
+        <ATCWaypoint id="WP3">
+            <ATCWaypointType>User</ATCWaypointType>
+            <WorldPosition>N28° 16' 46.53",E83° 44' 46.82",+009801.04</WorldPosition>
+            <ICAO>
+                <ICAOIdent>WP3</ICAOIdent>
+            </ICAO>
+        </ATCWaypoint>
+        <ATCWaypoint id="WP4">
+            <ATCWaypointType>User</ATCWaypointType>
+            <WorldPosition>N28° 18' 31.01",E83° 35' 52.88",+012000.00</WorldPosition>
+            <ICAO>
+                <ICAOIdent>WP4</ICAOIdent>
+            </ICAO>
+        </ATCWaypoint>
+        <ATCWaypoint id="WP5">
+            <ATCWaypointType>User</ATCWaypointType>
+            <WorldPosition>N28° 21' 29.42",E83° 33' 59.17",+012000.00</WorldPosition>
+            <ICAO>
+                <ICAOIdent>WP5</ICAOIdent>
+            </ICAO>
+        </ATCWaypoint>
+        <ATCWaypoint id="WP6">
+            <ATCWaypointType>User</ATCWaypointType>
+            <WorldPosition>N28° 22' 32.22",E83° 34' 12.63",+012000.00</WorldPosition>
+            <ICAO>
+                <ICAOIdent>WP6</ICAOIdent>
+            </ICAO>
+        </ATCWaypoint>
+        <ATCWaypoint id="WP7">
+            <ATCWaypointType>User</ATCWaypointType>
+            <WorldPosition>N28° 23' 36.11",E83° 35' 36.68",+012000.00</WorldPosition>
+            <ICAO>
+                <ICAOIdent>WP7</ICAOIdent>
+            </ICAO>
+        </ATCWaypoint>
+        <ATCWaypoint id="WP8">
+            <ATCWaypointType>User</ATCWaypointType>
+            <WorldPosition>N28° 25' 53.62",E83° 35' 55.82",+012000.00</WorldPosition>
+            <ICAO>
+                <ICAOIdent>WP8</ICAOIdent>
+            </ICAO>
+        </ATCWaypoint>
+        <ATCWaypoint id="WP9">
+            <ATCWaypointType>User</ATCWaypointType>
+            <WorldPosition>N28° 27' 27.63",E83° 37' 34.70",+012000.00</WorldPosition>
+            <ICAO>
+                <ICAOIdent>WP9</ICAOIdent>
+            </ICAO>
+        </ATCWaypoint>
+        <ATCWaypoint id="WP10">
+            <ATCWaypointType>User</ATCWaypointType>
+            <WorldPosition>N28° 29' 49.95",E83° 39' 9.87",+012000.00</WorldPosition>
+            <ICAO>
+                <ICAOIdent>WP10</ICAOIdent>
+            </ICAO>
+        </ATCWaypoint>
+        <ATCWaypoint id="WP11">
+            <ATCWaypointType>User</ATCWaypointType>
+            <WorldPosition>N28° 31' 30.95",E83° 39' 25.93",+012000.00</WorldPosition>
+            <ICAO>
+                <ICAOIdent>WP11</ICAOIdent>
+            </ICAO>
+        </ATCWaypoint>
+        <ATCWaypoint id="WP12">
+            <ATCWaypointType>User</ATCWaypointType>
+            <WorldPosition>N28° 33' 24.96",E83° 38' 13.01",+012000.00</WorldPosition>
+            <ICAO>
+                <ICAOIdent>WP12</ICAOIdent>
+            </ICAO>
+        </ATCWaypoint>
+        <ATCWaypoint id="WP13">
+            <ATCWaypointType>User</ATCWaypointType>
+            <WorldPosition>N28° 35' 43.89",E83° 38' 42.67",+012000.00</WorldPosition>
+            <ICAO>
+                <ICAOIdent>WP13</ICAOIdent>
+            </ICAO>
+        </ATCWaypoint>
+        <ATCWaypoint id="WP14">
+            <ATCWaypointType>User</ATCWaypointType>
+            <WorldPosition>N28° 36' 57.14",E83° 38' 32.18",+012000.00</WorldPosition>
+            <ICAO>
+                <ICAOIdent>WP14</ICAOIdent>
+            </ICAO>
+        </ATCWaypoint>
+        <ATCWaypoint id="WP15">
+            <ATCWaypointType>User</ATCWaypointType>
+            <WorldPosition>N28° 37' 44.87",E83° 36' 58.85",+012000.00</WorldPosition>
+            <ICAO>
+                <ICAOIdent>WP15</ICAOIdent>
+            </ICAO>
+        </ATCWaypoint>
+        <ATCWaypoint id="WP16">
+            <ATCWaypointType>User</ATCWaypointType>
+            <WorldPosition>N28° 38' 55.38",E83° 35' 37.91",+012000.00</WorldPosition>
+            <ICAO>
+                <ICAOIdent>WP16</ICAOIdent>
+            </ICAO>
+        </ATCWaypoint>
+        <ATCWaypoint id="WP17">
+            <ATCWaypointType>User</ATCWaypointType>
+            <WorldPosition>N28° 41' 50.51",E83° 37' 37.77",+011405.36</WorldPosition>
+            <ICAO>
+                <ICAOIdent>WP17</ICAOIdent>
+            </ICAO>
+        </ATCWaypoint>
+        <ATCWaypoint id="RW063">
+            <ATCWaypointType>User</ATCWaypointType>
+            <WorldPosition>N28° 43' 50.83",E83° 39' 55.43",+010458.88</WorldPosition>
+            <ICAO>
+                <ICAOIdent>RW063</ICAOIdent>
+            </ICAO>
+        </ATCWaypoint>
+        <ATCWaypoint id="RW063">
+            <ATCWaypointType>User</ATCWaypointType>
+            <WorldPosition>N28° 44' 35.80",E83° 40' 49.81",+010094.89</WorldPosition>
+            <ICAO>
+                <ICAOIdent>RW063</ICAOIdent>
+            </ICAO>
+        </ATCWaypoint>
+        <ATCWaypoint id="WP18">
+            <ATCWaypointType>User</ATCWaypointType>
+            <WorldPosition>N28° 45' 55.18",E83° 41' 53.45",+009556.14</WorldPosition>
+            <ICAO>
+                <ICAOIdent>WP18</ICAOIdent>
+            </ICAO>
+        </ATCWaypoint>
+        <ATCWaypoint id="RW06">
+            <ATCWaypointType>User</ATCWaypointType>
+            <WorldPosition>N28° 46' 42.59",E83° 43' 11.67",+009093.24</WorldPosition>
+            <ICAO>
+                <ICAOIdent>RW06</ICAOIdent>
+            </ICAO>
+        </ATCWaypoint>
+        <ATCWaypoint id="VNJS">
+            <ATCWaypointType>Airport</ATCWaypointType>
+            <WorldPosition>N28° 46' 52.00",E83° 43' 21.01",+008999.00</WorldPosition>
+            <ICAO>
+                <ICAOIdent>VNJS</ICAOIdent>
+            </ICAO>
+        </ATCWaypoint>
+    </FlightPlan.FlightPlan>
+</SimBase.Document>

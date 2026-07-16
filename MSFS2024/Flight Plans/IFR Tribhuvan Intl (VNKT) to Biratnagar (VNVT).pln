@@ -1,0 +1,197 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<SimBase.Document Type="AceXML" version="1,0">
+    <Descr>AceXML Document</Descr>
+    <FlightPlan.FlightPlan>
+        <Title>VNKT to VNVT</Title>
+        <FPType>IFR</FPType>
+        <RouteType>LowAlt</RouteType>
+        <CruisingAlt>10000</CruisingAlt>
+        <DepartureID>VNKT</DepartureID>
+        <DepartureLLA>N27° 42' 17.84",E85° 21' 37.16",+004328.00</DepartureLLA>
+        <DestinationID>VNVT</DestinationID>
+        <DestinationLLA>N26° 29' 3.00",E87° 15' 51.99",+000246.00</DestinationLLA>
+        <Descr>VNKT, VNVT</Descr>
+        <DeparturePosition>N PARKING 2</DeparturePosition>
+        <DepartureName>Tribhuvan International Airport</DepartureName>
+        <DestinationName>Biratnagar</DestinationName>
+        <AppVersion>
+            <AppVersionMajor>11</AppVersionMajor>
+            <AppVersionBuild>282174</AppVersionBuild>
+        </AppVersion>
+        <ATCWaypoint id="VNKT">
+            <ATCWaypointType>Airport</ATCWaypointType>
+            <WorldPosition>N27° 41' 46.00",E85° 21' 38.01",+004328.00</WorldPosition>
+            <ICAO>
+                <ICAOIdent>VNKT</ICAOIdent>
+            </ICAO>
+        </ATCWaypoint>
+        <ATCWaypoint id="WP1">
+            <ATCWaypointType>User</ATCWaypointType>
+            <WorldPosition>N27° 42' 33.17",E85° 21' 53.80",+004581.41</WorldPosition>
+        </ATCWaypoint>
+        <ATCWaypoint id="WP2">
+            <ATCWaypointType>User</ATCWaypointType>
+            <WorldPosition>N27° 41' 2.14",E85° 21' 12.33",+005121.57</WorldPosition>
+        </ATCWaypoint>
+        <ATCWaypoint id="KTM">
+            <ATCWaypointType>VOR</ATCWaypointType>
+            <WorldPosition>N27° 40' 25.00",E85° 20' 55.00",+005342.72</WorldPosition>
+            <ICAO>
+                <ICAORegion>VN</ICAORegion>
+                <ICAOIdent>KTM</ICAOIdent>
+            </ICAO>
+        </ATCWaypoint>
+        <ATCWaypoint id="KT814">
+            <ATCWaypointType>Intersection</ATCWaypointType>
+            <WorldPosition>N27° 39' 20.10",E85° 20' 25.88",+005727.04</WorldPosition>
+            <ICAO>
+                <ICAORegion>VN</ICAORegion>
+                <ICAOIdent>KT814</ICAOIdent>
+                <ICAOAirport>VNKT</ICAOAirport>
+            </ICAO>
+        </ATCWaypoint>
+        <ATCWaypoint id="KT520">
+            <ATCWaypointType>Intersection</ATCWaypointType>
+            <WorldPosition>N27° 38' 11.05",E85° 19' 54.49",+006136.68</WorldPosition>
+            <ICAO>
+                <ICAORegion>VN</ICAORegion>
+                <ICAOIdent>KT520</ICAOIdent>
+                <ICAOAirport>VNKT</ICAOAirport>
+            </ICAO>
+        </ATCWaypoint>
+        <ATCWaypoint id="D270D">
+            <ATCWaypointType>Intersection</ATCWaypointType>
+            <WorldPosition>N27° 40' 24.72",E85° 16' 26.71",+007388.42</WorldPosition>
+            <ICAO>
+                <ICAORegion>VN</ICAORegion>
+                <ICAOIdent>D270D</ICAOIdent>
+                <ICAOAirport>VNKT</ICAOAirport>
+            </ICAO>
+        </ATCWaypoint>
+        <ATCWaypoint id="D320D">
+            <ATCWaypointType>Intersection</ATCWaypointType>
+            <WorldPosition>N27° 43' 6.29",E85° 18' 22.89",+008442.49</WorldPosition>
+            <ICAO>
+                <ICAORegion>VN</ICAORegion>
+                <ICAOIdent>D320D</ICAOIdent>
+                <ICAOAirport>VNKT</ICAOAirport>
+            </ICAO>
+        </ATCWaypoint>
+        <ATCWaypoint id="D022C">
+            <ATCWaypointType>Intersection</ATCWaypointType>
+            <WorldPosition>N27° 42' 44.04",E85° 21' 58.55",+009500.24</WorldPosition>
+            <ICAO>
+                <ICAORegion>VN</ICAORegion>
+                <ICAOIdent>D022C</ICAOIdent>
+                <ICAOAirport>VNKT</ICAOAirport>
+            </ICAO>
+        </ATCWaypoint>
+        <ATCWaypoint id="KTC47">
+            <ATCWaypointType>Intersection</ATCWaypointType>
+            <WorldPosition>N27° 42' 10.64",E85° 24' 16.79",+010000.00</WorldPosition>
+            <ICAO>
+                <ICAORegion>VN</ICAORegion>
+                <ICAOIdent>KTC47</ICAOIdent>
+                <ICAOAirport>VNKT</ICAOAirport>
+            </ICAO>
+        </ATCWaypoint>
+        <ATCWaypoint id="30VO2">
+            <ATCWaypointType>Intersection</ATCWaypointType>
+            <WorldPosition>N27° 39' 38.24",E85° 24' 10.80",+010000.00</WorldPosition>
+            <ICAO>
+                <ICAORegion>VN</ICAORegion>
+                <ICAOIdent>30VO2</ICAOIdent>
+                <ICAOAirport>VNKT</ICAOAirport>
+            </ICAO>
+        </ATCWaypoint>
+        <ATCWaypoint id="DARIM">
+            <ATCWaypointType>Intersection</ATCWaypointType>
+            <WorldPosition>N27° 26' 24.43",E85° 43' 18.38",+010000.00</WorldPosition>
+            <ICAO>
+                <ICAORegion>VN</ICAORegion>
+                <ICAOIdent>DARIM</ICAOIdent>
+                <ICAOAirport>VNKT</ICAOAirport>
+            </ICAO>
+        </ATCWaypoint>
+        <ATCWaypoint id="AHALE">
+            <ATCWaypointType>Intersection</ATCWaypointType>
+            <WorldPosition>N27° 11' 48.00",E86° 7' 5.01",+010000.00</WorldPosition>
+            <ICAO>
+                <ICAORegion>VN</ICAORegion>
+                <ICAOIdent>AHALE</ICAOIdent>
+            </ICAO>
+        </ATCWaypoint>
+        <ATCWaypoint id="CHURE">
+            <ATCWaypointType>Intersection</ATCWaypointType>
+            <WorldPosition>N26° 51' 48.00",E86° 39' 7.01",+010000.00</WorldPosition>
+            <ICAO>
+                <ICAORegion>VN</ICAORegion>
+                <ICAOIdent>CHURE</ICAOIdent>
+            </ICAO>
+        </ATCWaypoint>
+        <ATCWaypoint id="HIMAL">
+            <ATCWaypointType>Intersection</ATCWaypointType>
+            <WorldPosition>N26° 46' 11.40",E86° 47' 30.60",+010000.00</WorldPosition>
+            <ICAO>
+                <ICAORegion>VN</ICAORegion>
+                <ICAOIdent>HIMAL</ICAOIdent>
+                <ICAOAirport>VNVT</ICAOAirport>
+            </ICAO>
+        </ATCWaypoint>
+        <ATCWaypoint id="LAURE">
+            <ATCWaypointType>Intersection</ATCWaypointType>
+            <WorldPosition>N26° 40' 27.60",E86° 56' 40.79",+007712.27</WorldPosition>
+            <ICAO>
+                <ICAORegion>VN</ICAORegion>
+                <ICAOIdent>LAURE</ICAOIdent>
+                <ICAOAirport>VNVT</ICAOAirport>
+            </ICAO>
+        </ATCWaypoint>
+        <ATCWaypoint id="WP3">
+            <ATCWaypointType>User</ATCWaypointType>
+            <WorldPosition>N26° 34' 23.43",E87° 5' 15.69",+004482.29</WorldPosition>
+        </ATCWaypoint>
+        <ATCWaypoint id="CD09Z">
+            <ATCWaypointType>Intersection</ATCWaypointType>
+            <WorldPosition>N26° 29' 12.48",E87° 7' 10.17",+002680.65</WorldPosition>
+            <ICAO>
+                <ICAORegion>VN</ICAORegion>
+                <ICAOIdent>CD09Z</ICAOIdent>
+                <ICAOAirport>VNVT</ICAOAirport>
+            </ICAO>
+        </ATCWaypoint>
+        <ATCWaypoint id="VT102">
+            <ATCWaypointType>Intersection</ATCWaypointType>
+            <WorldPosition>N26° 29' 10.11",E87° 8' 17.02",+002351.12</WorldPosition>
+            <ICAO>
+                <ICAORegion>VN</ICAORegion>
+                <ICAOIdent>VT102</ICAOIdent>
+                <ICAOAirport>VNVT</ICAOAirport>
+            </ICAO>
+        </ATCWaypoint>
+        <ATCWaypoint id="FN09">
+            <ATCWaypointType>Intersection</ATCWaypointType>
+            <WorldPosition>N26° 29' 7.89",E87° 10' 27.40",+001708.82</WorldPosition>
+            <ICAO>
+                <ICAORegion>VN</ICAORegion>
+                <ICAOIdent>FN09</ICAOIdent>
+                <ICAOAirport>VNVT</ICAOAirport>
+            </ICAO>
+        </ATCWaypoint>
+        <ATCWaypoint id="IF09">
+            <ATCWaypointType>User</ATCWaypointType>
+            <WorldPosition>N26° 29' 3.78",E87° 12' 1.25",+001246.00</WorldPosition>
+        </ATCWaypoint>
+        <ATCWaypoint id="RW09">
+            <ATCWaypointType>User</ATCWaypointType>
+            <WorldPosition>N26° 28' 56.87",E87° 15' 22.19",+000246.00</WorldPosition>
+        </ATCWaypoint>
+        <ATCWaypoint id="VNVT">
+            <ATCWaypointType>Airport</ATCWaypointType>
+            <WorldPosition>N26° 29' 3.00",E87° 15' 51.99",+000246.00</WorldPosition>
+            <ICAO>
+                <ICAOIdent>VNVT</ICAOIdent>
+            </ICAO>
+        </ATCWaypoint>
+    </FlightPlan.FlightPlan>
+</SimBase.Document>

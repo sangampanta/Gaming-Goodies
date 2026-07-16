@@ -1,0 +1,198 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<SimBase.Document Type="AceXML" version="1,0">
+    <Descr>AceXML Document</Descr>
+    <FlightPlan.FlightPlan>
+        <Title>VNCG to VNSB</Title>
+        <FPType>IFR</FPType>
+        <RouteType>LowAlt</RouteType>
+        <CruisingAlt>10000</CruisingAlt>
+        <DepartureID>VNCG</DepartureID>
+        <DepartureLLA>N26° 34' 18.41",E88° 5' 2.56",+000312.00</DepartureLLA>
+        <DestinationID>VNSB</DestinationID>
+        <DestinationLLA>N27° 48' 41.36",E86° 42' 43.91",+012362.00</DestinationLLA>
+        <Descr>VNCG, VNSB</Descr>
+        <DeparturePosition>PARKING 12</DeparturePosition>
+        <DepartureName>Chandragadhi</DepartureName>
+        <DestinationName>Syangboche Airport</DestinationName>
+        <AppVersion>
+            <AppVersionMajor>11</AppVersionMajor>
+            <AppVersionBuild>282174</AppVersionBuild>
+        </AppVersion>
+        <ATCWaypoint id="VNCG">
+            <ATCWaypointType>Airport</ATCWaypointType>
+            <WorldPosition>N26° 34' 11.22",E88° 4' 38.23",+000312.00</WorldPosition>
+            <ICAO>
+                <ICAOIdent>VNCG</ICAOIdent>
+            </ICAO>
+        </ATCWaypoint>
+        <ATCWaypoint id="Chandragad">
+            <ATCWaypointType>User</ATCWaypointType>
+            <WorldPosition>N26° 39' 41.66",E87° 41' 41.64",+010000.00</WorldPosition>
+        </ATCWaypoint>
+        <ATCWaypoint id="WP1">
+            <ATCWaypointType>User</ATCWaypointType>
+            <WorldPosition>N26° 51' 50.02",E87° 50' 8.39",+010000.00</WorldPosition>
+        </ATCWaypoint>
+        <ATCWaypoint id="VNIL">
+            <ATCWaypointType>Airport</ATCWaypointType>
+            <WorldPosition>N26° 52' 38.87",E87° 54' 19.64",+010000.00</WorldPosition>
+            <ICAO>
+                <ICAOIdent>VNIL</ICAOIdent>
+            </ICAO>
+        </ATCWaypoint>
+        <ATCWaypoint id="Taplejung">
+            <ATCWaypointType>User</ATCWaypointType>
+            <WorldPosition>N27° 17' 31.79",E87° 31' 32.94",+010000.00</WorldPosition>
+        </ATCWaypoint>
+        <ATCWaypoint id="VNTJ">
+            <ATCWaypointType>Airport</ATCWaypointType>
+            <WorldPosition>N27° 21' 5.16",E87° 41' 49.80",+010000.00</WorldPosition>
+            <ICAO>
+                <ICAOIdent>VNTJ</ICAOIdent>
+            </ICAO>
+        </ATCWaypoint>
+        <ATCWaypoint id="Tumlingtar">
+            <ATCWaypointType>User</ATCWaypointType>
+            <WorldPosition>N27° 7' 56.93",E87° 17' 51.63",+010000.00</WorldPosition>
+        </ATCWaypoint>
+        <ATCWaypoint id="VNTR">
+            <ATCWaypointType>Airport</ATCWaypointType>
+            <WorldPosition>N27° 19' 2.00",E87° 11' 42.99",+010000.00</WorldPosition>
+            <ICAO>
+                <ICAOIdent>VNTR</ICAOIdent>
+            </ICAO>
+        </ATCWaypoint>
+        <ATCWaypoint id="Bhojpur AP">
+            <ATCWaypointType>User</ATCWaypointType>
+            <WorldPosition>N26° 59' 13.01",E87° 7' 12.04",+010000.00</WorldPosition>
+        </ATCWaypoint>
+        <ATCWaypoint id="VNBJ">
+            <ATCWaypointType>Airport</ATCWaypointType>
+            <WorldPosition>N27° 8' 51.00",E87° 3' 3.00",+010000.00</WorldPosition>
+            <ICAO>
+                <ICAOIdent>VNBJ</ICAOIdent>
+            </ICAO>
+        </ATCWaypoint>
+        <ATCWaypoint id="Thamkharka">
+            <ATCWaypointType>User</ATCWaypointType>
+            <WorldPosition>N26° 53' 13.80",E86° 51' 28.83",+010000.00</WorldPosition>
+        </ATCWaypoint>
+        <ATCWaypoint id="VNTH">
+            <ATCWaypointType>Airport</ATCWaypointType>
+            <WorldPosition>N27° 2' 53.78",E86° 51' 28.48",+010000.00</WorldPosition>
+            <ICAO>
+                <ICAOIdent>VNTH</ICAOIdent>
+            </ICAO>
+        </ATCWaypoint>
+        <ATCWaypoint id="Bhojpur AP">
+            <ATCWaypointType>User</ATCWaypointType>
+            <WorldPosition>N27° 12' 22.48",E86° 54' 5.20",+010000.00</WorldPosition>
+        </ATCWaypoint>
+        <ATCWaypoint id="VNKD">
+            <ATCWaypointType>Airport</ATCWaypointType>
+            <WorldPosition>N27° 10' 51.00",E86° 46' 11.00",+010000.00</WorldPosition>
+            <ICAO>
+                <ICAOIdent>VNKD</ICAOIdent>
+            </ICAO>
+        </ATCWaypoint>
+        <ATCWaypoint id="Lamidanda">
+            <ATCWaypointType>User</ATCWaypointType>
+            <WorldPosition>N27° 16' 22.58",E86° 46' 13.99",+010000.00</WorldPosition>
+        </ATCWaypoint>
+        <ATCWaypoint id="VNLD">
+            <ATCWaypointType>Airport</ATCWaypointType>
+            <WorldPosition>N27° 15' 9.54",E86° 40' 20.86",+010000.00</WorldPosition>
+            <ICAO>
+                <ICAOIdent>VNLD</ICAOIdent>
+            </ICAO>
+        </ATCWaypoint>
+        <ATCWaypoint id="Rumjatar A">
+            <ATCWaypointType>User</ATCWaypointType>
+            <WorldPosition>N27° 13' 23.48",E86° 33' 48.08",+010000.00</WorldPosition>
+        </ATCWaypoint>
+        <ATCWaypoint id="VNRT">
+            <ATCWaypointType>Airport</ATCWaypointType>
+            <WorldPosition>N27° 18' 9.32",E86° 33' 3.91",+010000.00</WorldPosition>
+            <ICAO>
+                <ICAOIdent>VNRT</ICAOIdent>
+            </ICAO>
+        </ATCWaypoint>
+        <ATCWaypoint id="KangelDand">
+            <ATCWaypointType>User</ATCWaypointType>
+            <WorldPosition>N27° 27' 3.64",E86° 31' 51.59",+010000.00</WorldPosition>
+        </ATCWaypoint>
+        <ATCWaypoint id="VNKL">
+            <ATCWaypointType>Airport</ATCWaypointType>
+            <WorldPosition>N27° 24' 38.01",E86° 38' 47.81",+010000.00</WorldPosition>
+            <ICAO>
+                <ICAOIdent>VNKL</ICAOIdent>
+            </ICAO>
+        </ATCWaypoint>
+        <ATCWaypoint id="Khiji APR">
+            <ATCWaypointType>User</ATCWaypointType>
+            <WorldPosition>N27° 31' 16.91",E86° 15' 38.59",+010000.00</WorldPosition>
+        </ATCWaypoint>
+        <ATCWaypoint id="VNKC">
+            <ATCWaypointType>Airport</ATCWaypointType>
+            <WorldPosition>N27° 27' 15.30",E86° 18' 34.51",+010000.00</WorldPosition>
+            <ICAO>
+                <ICAOIdent>VNKC</ICAOIdent>
+            </ICAO>
+        </ATCWaypoint>
+        <ATCWaypoint id="Ramechhap">
+            <ATCWaypointType>User</ATCWaypointType>
+            <WorldPosition>N27° 17' 55.95",E85° 58' 5.69",+010000.00</WorldPosition>
+        </ATCWaypoint>
+        <ATCWaypoint id="VNRC">
+            <ATCWaypointType>Airport</ATCWaypointType>
+            <WorldPosition>N27° 23' 38.00",E86° 3' 40.99",+010000.00</WorldPosition>
+            <ICAO>
+                <ICAOIdent>VNRC</ICAOIdent>
+            </ICAO>
+        </ATCWaypoint>
+        <ATCWaypoint id="WP2">
+            <ATCWaypointType>User</ATCWaypointType>
+            <WorldPosition>N27° 32' 16.10",E86° 15' 28.23",+010000.00</WorldPosition>
+        </ATCWaypoint>
+        <ATCWaypoint id="VNJI">
+            <ATCWaypointType>Airport</ATCWaypointType>
+            <WorldPosition>N27° 37' 33.71",E86° 13' 50.29",+010000.00</WorldPosition>
+            <ICAO>
+                <ICAOIdent>VNJI</ICAOIdent>
+            </ICAO>
+        </ATCWaypoint>
+        <ATCWaypoint id="Phaplu APR">
+            <ATCWaypointType>User</ATCWaypointType>
+            <WorldPosition>N27° 26' 43.34",E86° 33' 9.29",+010000.00</WorldPosition>
+        </ATCWaypoint>
+        <ATCWaypoint id="VNPL">
+            <ATCWaypointType>Airport</ATCWaypointType>
+            <WorldPosition>N27° 31' 4.79",E86° 35' 6.60",+010000.00</WorldPosition>
+            <ICAO>
+                <ICAOIdent>VNPL</ICAOIdent>
+            </ICAO>
+        </ATCWaypoint>
+        <ATCWaypoint id="Lukla APR">
+            <ATCWaypointType>User</ATCWaypointType>
+            <WorldPosition>N27° 40' 6.25",E86° 41' 23.68",+010000.00</WorldPosition>
+        </ATCWaypoint>
+        <ATCWaypoint id="VNLK">
+            <ATCWaypointType>Airport</ATCWaypointType>
+            <WorldPosition>N27° 41' 13.44",E86° 43' 52.35",+010000.00</WorldPosition>
+            <ICAO>
+                <ICAOIdent>VNLK</ICAOIdent>
+            </ICAO>
+        </ATCWaypoint>
+        <ATCWaypoint id="Syangboche">
+            <ATCWaypointType>User</ATCWaypointType>
+            <WorldPosition>N27° 47' 43.81",E86° 44' 5.89",+010000.00</WorldPosition>
+        </ATCWaypoint>
+        <ATCWaypoint id="VNSB">
+            <ATCWaypointType>Airport</ATCWaypointType>
+            <WorldPosition>N27° 48' 41.36",E86° 42' 43.91",+012362.00</WorldPosition>
+            <ICAO>
+                <ICAOIdent>VNSB</ICAOIdent>
+            </ICAO>
+        </ATCWaypoint>
+    </FlightPlan.FlightPlan>
+</SimBase.Document>

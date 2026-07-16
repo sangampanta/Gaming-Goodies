@@ -1,0 +1,120 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<SimBase.Document Type="AceXML" version="1,0">
+    <Descr>AceXML Document</Descr>
+    <FlightPlan.FlightPlan>
+        <Title>VNBW to VNKT</Title>
+        <FPType>IFR</FPType>
+        <RouteType>LowAlt</RouteType>
+        <CruisingAlt>10000</CruisingAlt>
+        <DepartureID>VNBW</DepartureID>
+        <DepartureLLA>N27° 30' 26.00",E83° 25' 4.99",+000344.00</DepartureLLA>
+        <DestinationID>VNKT</DestinationID>
+        <DestinationLLA>N27° 41' 49.78",E85° 21' 28.53",+004395.00</DestinationLLA>
+        <Descr>VNBW, VNKT</Descr>
+        <DepartureName>Gautam Buddha</DepartureName>
+        <DestinationName>Tribhuvan Intl</DestinationName>
+        <AppVersion>
+            <AppVersionMajor>11</AppVersionMajor>
+            <AppVersionBuild>282174</AppVersionBuild>
+        </AppVersion>
+        <ATCWaypoint id="VNBW">
+            <ATCWaypointType>Airport</ATCWaypointType>
+            <WorldPosition>N27° 30' 26.00",E83° 25' 4.99",+000344.00</WorldPosition>
+            <ICAO>
+                <ICAOIdent>VNBW</ICAOIdent>
+            </ICAO>
+        </ATCWaypoint>
+        <ATCWaypoint id="RW10">
+            <ATCWaypointType>User</ATCWaypointType>
+            <WorldPosition>N27° 30' 24.15",E83° 24' 31.43",+000344.00</WorldPosition>
+        </ATCWaypoint>
+        <ATCWaypoint id="RW103">
+            <ATCWaypointType>User</ATCWaypointType>
+            <WorldPosition>N27° 29' 56.44",E83° 27' 51.90",+001288.85</WorldPosition>
+        </ATCWaypoint>
+        <ATCWaypoint id="SURES">
+            <ATCWaypointType>Intersection</ATCWaypointType>
+            <WorldPosition>N27° 30' 21.40",E83° 24' 51.34",+002140.16</WorldPosition>
+            <ICAO>
+                <ICAORegion>VN</ICAORegion>
+                <ICAOIdent>SURES</ICAOIdent>
+                <ICAOAirport>VNBW</ICAOAirport>
+            </ICAO>
+        </ATCWaypoint>
+        <ATCWaypoint id="BWA">
+            <ATCWaypointType>VOR</ATCWaypointType>
+            <WorldPosition>N27° 30' 12.00",E83° 25' 58.00",+002454.59</WorldPosition>
+            <ICAO>
+                <ICAORegion>VN</ICAORegion>
+                <ICAOIdent>BWA</ICAOIdent>
+            </ICAO>
+        </ATCWaypoint>
+        <ATCWaypoint id="D099A">
+            <ATCWaypointType>Intersection</ATCWaypointType>
+            <WorldPosition>N27° 30' 2.67",E83° 27' 4.66",+002768.98</WorldPosition>
+            <ICAO>
+                <ICAORegion>VN</ICAORegion>
+                <ICAOIdent>D099A</ICAOIdent>
+                <ICAOAirport>VNBW</ICAOAirport>
+            </ICAO>
+        </ATCWaypoint>
+        <ATCWaypoint id="FD28Z">
+            <ATCWaypointType>Intersection</ATCWaypointType>
+            <WorldPosition>N27° 29' 43.72",E83° 29' 17.92",+003397.75</WorldPosition>
+            <ICAO>
+                <ICAORegion>VN</ICAORegion>
+                <ICAOIdent>FD28Z</ICAOIdent>
+                <ICAOAirport>VNBW</ICAOAirport>
+            </ICAO>
+        </ATCWaypoint>
+        <ATCWaypoint id="50VOR">
+            <ATCWaypointType>Intersection</ATCWaypointType>
+            <WorldPosition>N27° 29' 24.82",E83° 31' 31.19",+004026.51</WorldPosition>
+            <ICAO>
+                <ICAORegion>VN</ICAORegion>
+                <ICAOIdent>50VOR</ICAOIdent>
+                <ICAOAirport>VNBW</ICAOAirport>
+            </ICAO>
+        </ATCWaypoint>
+        <ATCWaypoint id="CD28Z">
+            <ATCWaypointType>Intersection</ATCWaypointType>
+            <WorldPosition>N27° 29' 5.89",E83° 33' 44.45",+004655.32</WorldPosition>
+            <ICAO>
+                <ICAORegion>VN</ICAORegion>
+                <ICAOIdent>CD28Z</ICAOIdent>
+                <ICAOAirport>VNBW</ICAOAirport>
+            </ICAO>
+        </ATCWaypoint>
+        <ATCWaypoint id="WP1">
+            <ATCWaypointType>User</ATCWaypointType>
+            <WorldPosition>N27° 27' 25.24",E83° 44' 54.42",+007821.77</WorldPosition>
+        </ATCWaypoint>
+        <ATCWaypoint id="BARDA">
+            <ATCWaypointType>Intersection</ATCWaypointType>
+            <WorldPosition>N27° 36' 6.23",E83° 59' 3.80",+010000.00</WorldPosition>
+            <ICAO>
+                <ICAORegion>VN</ICAORegion>
+                <ICAOIdent>BARDA</ICAOIdent>
+                <ICAOAirport>VNBW</ICAOAirport>
+            </ICAO>
+        </ATCWaypoint>
+        <ATCWaypoint id="NAWAL">
+            <ATCWaypointType>Intersection</ATCWaypointType>
+            <WorldPosition>N27° 38' 2.55",E84° 10' 6.53",+010000.00</WorldPosition>
+            <ICAO>
+                <ICAORegion>VN</ICAORegion>
+                <ICAOIdent>NAWAL</ICAOIdent>
+                <ICAOAirport>VNBW</ICAOAirport>
+            </ICAO>
+        </ATCWaypoint>
+        <ATCWaypoint id="VNKT">
+            <ATCWaypointType>Airport</ATCWaypointType>
+            <WorldPosition>N27° 41' 46.00",E85° 21' 38.01",+004395.00</WorldPosition>
+            <ApproachTypeFP>VORDME</ApproachTypeFP>
+            <RunwayNumberFP>2</RunwayNumberFP>
+            <ICAO>
+                <ICAOIdent>VNKT</ICAOIdent>
+            </ICAO>
+        </ATCWaypoint>
+    </FlightPlan.FlightPlan>
+</SimBase.Document>

@@ -1,0 +1,55 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<SimBase.Document Type="AceXML" version="1,0">
+    <Descr>AceXML Document</Descr>
+    <FlightPlan.FlightPlan>
+        <Title>VNKT to VNPR</Title>
+        <FPType>IFR</FPType>
+        <RouteType>LowAlt</RouteType>
+        <CruisingAlt>12000</CruisingAlt>
+        <DepartureID>VNKT</DepartureID>
+        <DepartureLLA>N27° 41' 59.40",E85° 21' 30.67",+004328.00</DepartureLLA>
+        <DestinationID>VNPR</DestinationID>
+        <DestinationLLA>N28° 11' 1.60",E84° 0' 53.61",+002636.00</DestinationLLA>
+        <Descr>VNKT, VNPR created by Little Navmap 2.8.12</Descr>
+        <DeparturePosition>GATE 4</DeparturePosition>
+        <DepartureName>Tribhuvan International Airport</DepartureName>
+        <DestinationName>Pokhara Intl</DestinationName>
+        <AppVersion>
+            <AppVersionMajor>11</AppVersionMajor>
+            <AppVersionBuild>282174</AppVersionBuild>
+        </AppVersion>
+        <ATCWaypoint id="VNKT">
+            <ATCWaypointType>Airport</ATCWaypointType>
+            <WorldPosition>N27° 41' 46.00",E85° 21' 38.01",+004328.00</WorldPosition>
+            <ICAO>
+                <ICAOIdent>VNKT</ICAOIdent>
+            </ICAO>
+        </ATCWaypoint>
+        <ATCWaypoint id="KTM">
+            <ATCWaypointType>VOR</ATCWaypointType>
+            <WorldPosition>N27° 40' 25.00",E85° 20' 54.97",+004834.15</WorldPosition>
+            <ICAO>
+                <ICAORegion>VN</ICAORegion>
+                <ICAOIdent>KTM</ICAOIdent>
+            </ICAO>
+        </ATCWaypoint>
+        <ATCWaypoint id="MANKA">
+            <ATCWaypointType>Intersection</ATCWaypointType>
+            <WorldPosition>N28° 0' 28.00",E84° 29' 6.94",+010782.19</WorldPosition>
+            <ATCAirway>W41</ATCAirway>
+            <ICAO>
+                <ICAORegion>VN</ICAORegion>
+                <ICAOIdent>MANKA</ICAOIdent>
+            </ICAO>
+        </ATCWaypoint>
+        <ATCWaypoint id="VNPR">
+            <ATCWaypointType>Airport</ATCWaypointType>
+            <WorldPosition>N28° 11' 1.60",E84° 0' 53.61",+002636.00</WorldPosition>
+            <ApproachTypeFP>ILS</ApproachTypeFP>
+            <RunwayNumberFP>30</RunwayNumberFP>
+            <ICAO>
+                <ICAOIdent>VNPR</ICAOIdent>
+            </ICAO>
+        </ATCWaypoint>
+    </FlightPlan.FlightPlan>
+</SimBase.Document>

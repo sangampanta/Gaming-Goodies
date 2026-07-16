@@ -1,0 +1,90 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<SimBase.Document Type="AceXML" version="1,0">
+    <Descr>AceXML Document</Descr>
+    <FlightPlan.FlightPlan>
+        <Title>VNSI to VNKT</Title>
+        <FPType>IFR</FPType>
+        <RouteType>LowAlt</RouteType>
+        <CruisingAlt>10000</CruisingAlt>
+        <DepartureID>VNSI</DepartureID>
+        <DepartureLLA>N27° 9' 45.00",E84° 58' 54.00",+000445.00</DepartureLLA>
+        <DestinationID>VNKT</DestinationID>
+        <DestinationLLA>N27° 41' 49.78",E85° 21' 28.53",+004395.00</DestinationLLA>
+        <Descr>VNSI, VNKT</Descr>
+        <DepartureName>Simara</DepartureName>
+        <DestinationName>Tribhuvan Intl</DestinationName>
+        <AppVersion>
+            <AppVersionMajor>11</AppVersionMajor>
+            <AppVersionBuild>282174</AppVersionBuild>
+        </AppVersion>
+        <ATCWaypoint id="VNSI">
+            <ATCWaypointType>Airport</ATCWaypointType>
+            <WorldPosition>N27° 9' 36.00",E84° 58' 47.00",+000445.00</WorldPosition>
+            <ICAO>
+                <ICAOIdent>VNSI</ICAOIdent>
+            </ICAO>
+        </ATCWaypoint>
+        <ATCWaypoint id="RW01">
+            <ATCWaypointType>User</ATCWaypointType>
+            <WorldPosition>N27° 9' 17.00",E84° 58' 43.01",+010000.00</WorldPosition>
+        </ATCWaypoint>
+        <ATCWaypoint id="RW013">
+            <ATCWaypointType>User</ATCWaypointType>
+            <WorldPosition>N27° 12' 13.13",E84° 59' 24.73",+010000.00</WorldPosition>
+        </ATCWaypoint>
+        <ATCWaypoint id="30VO2">
+            <ATCWaypointType>Intersection</ATCWaypointType>
+            <WorldPosition>N27° 12' 48.76",E84° 59' 31.05",+010000.00</WorldPosition>
+            <ICAO>
+                <ICAORegion>VN</ICAORegion>
+                <ICAOIdent>30VO2</ICAOIdent>
+                <ICAOAirport>VNSI</ICAOAirport>
+            </ICAO>
+        </ATCWaypoint>
+        <ATCWaypoint id="40VO2">
+            <ATCWaypointType>Intersection</ATCWaypointType>
+            <WorldPosition>N27° 13' 48.02",E84° 59' 42.75",+010000.00</WorldPosition>
+            <ICAO>
+                <ICAORegion>VN</ICAORegion>
+                <ICAOIdent>40VO2</ICAOIdent>
+                <ICAOAirport>VNSI</ICAOAirport>
+            </ICAO>
+        </ATCWaypoint>
+        <ATCWaypoint id="50VOR">
+            <ATCWaypointType>Intersection</ATCWaypointType>
+            <WorldPosition>N27° 14' 47.27",E84° 59' 54.45",+010000.00</WorldPosition>
+            <ICAO>
+                <ICAORegion>VN</ICAORegion>
+                <ICAOIdent>50VOR</ICAOIdent>
+                <ICAOAirport>VNSI</ICAOAirport>
+            </ICAO>
+        </ATCWaypoint>
+        <ATCWaypoint id="KTC08">
+            <ATCWaypointType>Intersection</ATCWaypointType>
+            <WorldPosition>N27° 18' 26.08",E85° 0' 49.91",+010000.00</WorldPosition>
+            <ICAO>
+                <ICAORegion>VN</ICAORegion>
+                <ICAOIdent>KTC08</ICAOIdent>
+                <ICAOAirport>VNKT</ICAOAirport>
+            </ICAO>
+        </ATCWaypoint>
+        <ATCWaypoint id="GURAS">
+            <ATCWaypointType>Intersection</ATCWaypointType>
+            <WorldPosition>N27° 24' 36.00",E85° 13' 46.01",+010000.00</WorldPosition>
+            <ICAO>
+                <ICAORegion>VN</ICAORegion>
+                <ICAOIdent>GURAS</ICAOIdent>
+                <ICAOAirport>VNKT</ICAOAirport>
+            </ICAO>
+        </ATCWaypoint>
+        <ATCWaypoint id="VNKT">
+            <ATCWaypointType>Airport</ATCWaypointType>
+            <WorldPosition>N27° 41' 46.00",E85° 21' 38.01",+004395.00</WorldPosition>
+            <ApproachTypeFP>RNAV</ApproachTypeFP>
+            <RunwayNumberFP>2</RunwayNumberFP>
+            <ICAO>
+                <ICAOIdent>VNKT</ICAOIdent>
+            </ICAO>
+        </ATCWaypoint>
+    </FlightPlan.FlightPlan>
+</SimBase.Document>

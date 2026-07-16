@@ -1,0 +1,72 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<SimBase.Document Type="AceXML" version="1,0">
+    <Descr>AceXML Document</Descr>
+    <FlightPlan.FlightPlan>
+        <Title>VNBP to VNKT</Title>
+        <FPType>IFR</FPType>
+        <RouteType>LowAlt</RouteType>
+        <CruisingAlt>10000</CruisingAlt>
+        <DepartureID>VNBP</DepartureID>
+        <DepartureLLA>N27° 40' 41.00",E84° 25' 46.00",+000679.00</DepartureLLA>
+        <DestinationID>VNKT</DestinationID>
+        <DestinationLLA>N27° 41' 49.78",E85° 21' 28.53",+004395.00</DestinationLLA>
+        <Descr>VNBP, VNKT</Descr>
+        <DepartureName>Bharatpur</DepartureName>
+        <DestinationName>Tribhuvan Intl</DestinationName>
+        <AppVersion>
+            <AppVersionMajor>11</AppVersionMajor>
+            <AppVersionBuild>282174</AppVersionBuild>
+        </AppVersion>
+        <ATCWaypoint id="VNBP">
+            <ATCWaypointType>Airport</ATCWaypointType>
+            <WorldPosition>N27° 40' 41.00",E84° 25' 46.00",+000679.00</WorldPosition>
+            <ICAO>
+                <ICAOIdent>VNBP</ICAOIdent>
+            </ICAO>
+        </ATCWaypoint>
+        <ATCWaypoint id="RW15">
+            <ATCWaypointType>User</ATCWaypointType>
+            <WorldPosition>N27° 40' 54.11",E84° 25' 31.30",+000679.00</WorldPosition>
+        </ATCWaypoint>
+        <ATCWaypoint id="RW153">
+            <ATCWaypointType>User</ATCWaypointType>
+            <WorldPosition>N27° 38' 17.06",E84° 27' 10.59",+001650.86</WorldPosition>
+        </ATCWaypoint>
+        <ATCWaypoint id="KTC30">
+            <ATCWaypointType>Intersection</ATCWaypointType>
+            <WorldPosition>N27° 33' 17.27",E84° 48' 4.65",+007869.39</WorldPosition>
+            <ICAO>
+                <ICAORegion>VN</ICAORegion>
+                <ICAOIdent>KTC30</ICAOIdent>
+                <ICAOAirport>VNKT</ICAOAirport>
+            </ICAO>
+        </ATCWaypoint>
+        <ATCWaypoint id="KTC21">
+            <ATCWaypointType>Intersection</ATCWaypointType>
+            <WorldPosition>N27° 27' 47.18",E85° 11' 4.70",+010000.00</WorldPosition>
+            <ICAO>
+                <ICAORegion>VN</ICAORegion>
+                <ICAOIdent>KTC21</ICAOIdent>
+                <ICAOAirport>VNKT</ICAOAirport>
+            </ICAO>
+        </ATCWaypoint>
+        <ATCWaypoint id="KT530">
+            <ATCWaypointType>Intersection</ATCWaypointType>
+            <WorldPosition>N27° 28' 40.43",E85° 14' 46.87",+010000.00</WorldPosition>
+            <ICAO>
+                <ICAORegion>VN</ICAORegion>
+                <ICAOIdent>KT530</ICAOIdent>
+                <ICAOAirport>VNKT</ICAOAirport>
+            </ICAO>
+        </ATCWaypoint>
+        <ATCWaypoint id="VNKT">
+            <ATCWaypointType>Airport</ATCWaypointType>
+            <WorldPosition>N27° 41' 46.00",E85° 21' 38.01",+004395.00</WorldPosition>
+            <ApproachTypeFP>VORDME</ApproachTypeFP>
+            <RunwayNumberFP>2</RunwayNumberFP>
+            <ICAO>
+                <ICAOIdent>VNKT</ICAOIdent>
+            </ICAO>
+        </ATCWaypoint>
+    </FlightPlan.FlightPlan>
+</SimBase.Document>

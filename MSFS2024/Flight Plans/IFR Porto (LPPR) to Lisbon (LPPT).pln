@@ -1,0 +1,139 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<SimBase.Document Type="AceXML" version="1,0">
+    <Descr>AceXML Document</Descr>
+    <FlightPlan.FlightPlan>
+        <Title>LPPR to LPPT</Title>
+        <FPType>IFR</FPType>
+        <RouteType>LowAlt</RouteType>
+        <CruisingAlt>10000</CruisingAlt>
+        <DepartureID>LPPR</DepartureID>
+        <DepartureLLA>N41° 14' 7.99",W8° 40' 41.00",+000227.00</DepartureLLA>
+        <DestinationID>LPPT</DestinationID>
+        <DestinationLLA>N38° 46' 27.00",W9° 8' 3.00",+000374.00</DestinationLLA>
+        <Descr>LPPR, LPPT</Descr>
+        <DepartureName>Francisco Sa Carneiro</DepartureName>
+        <DestinationName>Lisbon</DestinationName>
+        <AppVersion>
+            <AppVersionMajor>11</AppVersionMajor>
+            <AppVersionBuild>282174</AppVersionBuild>
+        </AppVersion>
+        <ATCWaypoint id="LPPR">
+            <ATCWaypointType>Airport</ATCWaypointType>
+            <WorldPosition>N41° 14' 7.99",W8° 40' 41.00",+000227.00</WorldPosition>
+            <ICAO>
+                <ICAOIdent>LPPR</ICAOIdent>
+            </ICAO>
+        </ATCWaypoint>
+        <ATCWaypoint id="RW17">
+            <ATCWaypointType>User</ATCWaypointType>
+            <WorldPosition>N41° 15' 47.98",W8° 41' 6.92",+000227.00</WorldPosition>
+            <DepartureFP>MANI9R</DepartureFP>
+            <RunwayNumberFP>17</RunwayNumberFP>
+        </ATCWaypoint>
+        <ATCWaypoint id="XAPIM">
+            <ATCWaypointType>Intersection</ATCWaypointType>
+            <WorldPosition>N41° 4' 41.00",W8° 38' 12.00",+003918.26</WorldPosition>
+            <DepartureFP>MANI9R</DepartureFP>
+            <RunwayNumberFP>17</RunwayNumberFP>
+            <ICAO>
+                <ICAORegion>LP</ICAORegion>
+                <ICAOIdent>XAPIM</ICAOIdent>
+                <ICAOAirport>LPPR</ICAOAirport>
+            </ICAO>
+        </ATCWaypoint>
+        <ATCWaypoint id="PR665">
+            <ATCWaypointType>Intersection</ATCWaypointType>
+            <WorldPosition>N40° 56' 33.00",W8° 37' 46.00",+006569.98</WorldPosition>
+            <DepartureFP>MANI9R</DepartureFP>
+            <RunwayNumberFP>17</RunwayNumberFP>
+            <ICAO>
+                <ICAORegion>LP</ICAORegion>
+                <ICAOIdent>PR665</ICAOIdent>
+                <ICAOAirport>LPPR</ICAOAirport>
+            </ICAO>
+        </ATCWaypoint>
+        <ATCWaypoint id="MANIK">
+            <ATCWaypointType>Intersection</ATCWaypointType>
+            <WorldPosition>N40° 41' 31.00",W8° 36' 58.00",+010000.00</WorldPosition>
+            <DepartureFP>MANI9R</DepartureFP>
+            <RunwayNumberFP>17</RunwayNumberFP>
+            <ICAO>
+                <ICAORegion>LP</ICAORegion>
+                <ICAOIdent>MANIK</ICAOIdent>
+            </ICAO>
+        </ATCWaypoint>
+        <ATCWaypoint id="XAMAX">
+            <ATCWaypointType>Intersection</ATCWaypointType>
+            <WorldPosition>N40° 1' 52.01",W8° 32' 10.00",+010000.00</WorldPosition>
+            <ArrivalFP>XAMA4B</ArrivalFP>
+            <RunwayNumberFP>21</RunwayNumberFP>
+            <ICAO>
+                <ICAORegion>LP</ICAORegion>
+                <ICAOIdent>XAMAX</ICAOIdent>
+            </ICAO>
+        </ATCWaypoint>
+        <ATCWaypoint id="FTM">
+            <ATCWaypointType>VOR</ATCWaypointType>
+            <WorldPosition>N39° 39' 56.50",W8° 29' 33.50",+010000.00</WorldPosition>
+            <ArrivalFP>XAMA4B</ArrivalFP>
+            <RunwayNumberFP>21</RunwayNumberFP>
+            <ICAO>
+                <ICAORegion>LP</ICAORegion>
+                <ICAOIdent>FTM</ICAOIdent>
+            </ICAO>
+        </ATCWaypoint>
+        <ATCWaypoint id="RINOR">
+            <ATCWaypointType>Intersection</ATCWaypointType>
+            <WorldPosition>N39° 12' 37.34",W8° 47' 27.66",+010000.00</WorldPosition>
+            <ArrivalFP>XAMA4B</ArrivalFP>
+            <RunwayNumberFP>21</RunwayNumberFP>
+            <ICAO>
+                <ICAORegion>LP</ICAORegion>
+                <ICAOIdent>RINOR</ICAOIdent>
+                <ICAOAirport>LPPT</ICAOAirport>
+            </ICAO>
+        </ATCWaypoint>
+        <ATCWaypoint id="PT410">
+            <ATCWaypointType>Intersection</ATCWaypointType>
+            <WorldPosition>N39° 7' 8.47",W8° 53' 0.93",+007940.71</WorldPosition>
+            <ArrivalFP>XAMA4B</ArrivalFP>
+            <RunwayNumberFP>21</RunwayNumberFP>
+            <ICAO>
+                <ICAORegion>LP</ICAORegion>
+                <ICAOIdent>PT410</ICAOIdent>
+                <ICAOAirport>LPPT</ICAOAirport>
+            </ICAO>
+        </ATCWaypoint>
+        <ATCWaypoint id="PT411">
+            <ATCWaypointType>Intersection</ATCWaypointType>
+            <WorldPosition>N39° 1' 39.34",W8° 58' 33.34",+005622.69</WorldPosition>
+            <ArrivalFP>XAMA4B</ArrivalFP>
+            <RunwayNumberFP>21</RunwayNumberFP>
+            <ICAO>
+                <ICAORegion>LP</ICAORegion>
+                <ICAOIdent>PT411</ICAOIdent>
+                <ICAOAirport>LPPT</ICAOAirport>
+            </ICAO>
+        </ATCWaypoint>
+        <ATCWaypoint id="UPKAT">
+            <ATCWaypointType>Intersection</ATCWaypointType>
+            <WorldPosition>N38° 57' 59.00",W9° 2' 12.00",+004080.42</WorldPosition>
+            <ArrivalFP>XAMA4B</ArrivalFP>
+            <RunwayNumberFP>21</RunwayNumberFP>
+            <ICAO>
+                <ICAORegion>LP</ICAORegion>
+                <ICAOIdent>UPKAT</ICAOIdent>
+                <ICAOAirport>LPPT</ICAOAirport>
+            </ICAO>
+        </ATCWaypoint>
+        <ATCWaypoint id="LPPT">
+            <ATCWaypointType>Airport</ATCWaypointType>
+            <WorldPosition>N38° 46' 27.00",W9° 8' 3.00",+000374.00</WorldPosition>
+            <ApproachTypeFP>NDB</ApproachTypeFP>
+            <RunwayNumberFP>21</RunwayNumberFP>
+            <ICAO>
+                <ICAOIdent>LPPT</ICAOIdent>
+            </ICAO>
+        </ATCWaypoint>
+    </FlightPlan.FlightPlan>
+</SimBase.Document>

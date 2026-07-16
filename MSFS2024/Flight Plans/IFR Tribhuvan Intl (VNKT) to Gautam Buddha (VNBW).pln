@@ -1,0 +1,102 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<SimBase.Document Type="AceXML" version="1,0">
+    <Descr>AceXML Document</Descr>
+    <FlightPlan.FlightPlan>
+        <Title>VNKT to VNBW</Title>
+        <FPType>IFR</FPType>
+        <RouteType>LowAlt</RouteType>
+        <CruisingAlt>10000</CruisingAlt>
+        <DepartureID>VNKT</DepartureID>
+        <DepartureLLA>N27° 41' 49.78",E85° 21' 28.53",+004395.00</DepartureLLA>
+        <DestinationID>VNBW</DestinationID>
+        <DestinationLLA>N27° 30' 26.00",E83° 25' 4.99",+000344.00</DestinationLLA>
+        <Descr>VNKT, VNBW</Descr>
+        <DepartureName>Tribhuvan Intl</DepartureName>
+        <DestinationName>Gautam Buddha</DestinationName>
+        <AppVersion>
+            <AppVersionMajor>11</AppVersionMajor>
+            <AppVersionBuild>282174</AppVersionBuild>
+        </AppVersion>
+        <ATCWaypoint id="VNKT">
+            <ATCWaypointType>Airport</ATCWaypointType>
+            <WorldPosition>N27° 41' 46.00",E85° 21' 38.01",+004395.00</WorldPosition>
+            <ICAO>
+                <ICAOIdent>VNKT</ICAOIdent>
+            </ICAO>
+        </ATCWaypoint>
+        <ATCWaypoint id="RW20">
+            <ATCWaypointType>User</ATCWaypointType>
+            <WorldPosition>N27° 42' 33.76",E85° 21' 53.96",+010000.00</WorldPosition>
+            <DepartureFP>DARK1A</DepartureFP>
+            <RunwayNumberFP>20</RunwayNumberFP>
+        </ATCWaypoint>
+        <ATCWaypoint id="KTM">
+            <ATCWaypointType>VOR</ATCWaypointType>
+            <WorldPosition>N27° 40' 25.00",E85° 20' 55.00",+010000.00</WorldPosition>
+            <DepartureFP>DARK1A</DepartureFP>
+            <RunwayNumberFP>20</RunwayNumberFP>
+            <ICAO>
+                <ICAORegion>VN</ICAORegion>
+                <ICAOIdent>KTM</ICAOIdent>
+            </ICAO>
+        </ATCWaypoint>
+        <ATCWaypoint id="D270D">
+            <ATCWaypointType>Intersection</ATCWaypointType>
+            <WorldPosition>N27° 40' 24.72",E85° 16' 26.71",+010000.00</WorldPosition>
+            <DepartureFP>DARK1A</DepartureFP>
+            <RunwayNumberFP>20</RunwayNumberFP>
+            <ICAO>
+                <ICAORegion>VN</ICAORegion>
+                <ICAOIdent>D270D</ICAOIdent>
+                <ICAOAirport>VNKT</ICAOAirport>
+            </ICAO>
+        </ATCWaypoint>
+        <ATCWaypoint id="DARKE">
+            <ATCWaypointType>Intersection</ATCWaypointType>
+            <WorldPosition>N27° 44' 41.00",E85° 6' 18.01",+010000.00</WorldPosition>
+            <DepartureFP>DARK1A</DepartureFP>
+            <RunwayNumberFP>20</RunwayNumberFP>
+            <ICAO>
+                <ICAORegion>VN</ICAORegion>
+                <ICAOIdent>DARKE</ICAOIdent>
+            </ICAO>
+        </ATCWaypoint>
+        <ATCWaypoint id="NAWAL">
+            <ATCWaypointType>Intersection</ATCWaypointType>
+            <WorldPosition>N27° 38' 2.55",E84° 10' 6.53",+010000.00</WorldPosition>
+            <ICAO>
+                <ICAORegion>VN</ICAORegion>
+                <ICAOIdent>NAWAL</ICAOIdent>
+                <ICAOAirport>VNBW</ICAOAirport>
+            </ICAO>
+        </ATCWaypoint>
+        <ATCWaypoint id="BARDA">
+            <ATCWaypointType>Intersection</ATCWaypointType>
+            <WorldPosition>N27° 36' 6.23",E83° 59' 3.80",+010000.00</WorldPosition>
+            <ICAO>
+                <ICAORegion>VN</ICAORegion>
+                <ICAOIdent>BARDA</ICAOIdent>
+                <ICAOAirport>VNBW</ICAOAirport>
+            </ICAO>
+        </ATCWaypoint>
+        <ATCWaypoint id="CD28Z">
+            <ATCWaypointType>Intersection</ATCWaypointType>
+            <WorldPosition>N27° 29' 5.89",E83° 33' 44.45",+010000.00</WorldPosition>
+            <ICAO>
+                <ICAORegion>VN</ICAORegion>
+                <ICAOIdent>CD28Z</ICAOIdent>
+                <ICAOAirport>VNBW</ICAOAirport>
+            </ICAO>
+        </ATCWaypoint>
+        <ATCWaypoint id="VNBW">
+            <ATCWaypointType>Airport</ATCWaypointType>
+            <WorldPosition>N27° 30' 26.00",E83° 25' 4.99",+000344.00</WorldPosition>
+            <SuffixFP>Y</SuffixFP>
+            <ApproachTypeFP>VORDME</ApproachTypeFP>
+            <RunwayNumberFP>28</RunwayNumberFP>
+            <ICAO>
+                <ICAOIdent>VNBW</ICAOIdent>
+            </ICAO>
+        </ATCWaypoint>
+    </FlightPlan.FlightPlan>
+</SimBase.Document>

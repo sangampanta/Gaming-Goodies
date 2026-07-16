@@ -1,0 +1,75 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<SimBase.Document Type="AceXML" version="1,0">
+    <Descr>AceXML Document</Descr>
+    <FlightPlan.FlightPlan>
+        <Title>VNPR to VNBW</Title>
+        <FPType>IFR</FPType>
+        <RouteType>LowAlt</RouteType>
+        <CruisingAlt>5500</CruisingAlt>
+        <DepartureID>VNPR</DepartureID>
+        <DepartureLLA>N28° 11' 12.61",E84° 0' 56.91",+002636.00</DepartureLLA>
+        <DestinationID>VNBW</DestinationID>
+        <DestinationLLA>N27° 30' 26.00",E83° 25' 4.91",+000343.00</DestinationLLA>
+        <Descr>VNPR, VNBW created by Little Navmap 3.0.9</Descr>
+        <DeparturePosition>PARKING 9</DeparturePosition>
+        <DepartureName>Pokhara Intl</DepartureName>
+        <DestinationName>Gautam Buddha Intl</DestinationName>
+        <AppVersion>
+            <AppVersionMajor>11</AppVersionMajor>
+            <AppVersionBuild>282174</AppVersionBuild>
+        </AppVersion>
+        <ATCWaypoint id="VNPR">
+            <ATCWaypointType>Airport</ATCWaypointType>
+            <WorldPosition>N28° 11' 1.60",E84° 0' 53.61",+002636.00</WorldPosition>
+            <ICAO>
+                <ICAOIdent>VNPR</ICAOIdent>
+            </ICAO>
+        </ATCWaypoint>
+        <ATCWaypoint id="RW12">
+            <ATCWaypointType>User</ATCWaypointType>
+            <WorldPosition>N28° 11' 18.97",E84° 0' 12.08",+002636.00</WorldPosition>
+            <DepartureFP>NARA1A</DepartureFP>
+            <RunwayNumberFP>12</RunwayNumberFP>
+            <ICAO>
+                <ICAOIdent>RW12</ICAOIdent>
+            </ICAO>
+        </ATCWaypoint>
+        <ATCWaypoint id="Altitude">
+            <ATCWaypointType>User</ATCWaypointType>
+            <WorldPosition>N28° 10' 27.45",E84° 2' 15.02",+004600.00</WorldPosition>
+            <DepartureFP>NARA1A</DepartureFP>
+            <RunwayNumberFP>12</RunwayNumberFP>
+            <ICAO>
+                <ICAOIdent>Altitude</ICAOIdent>
+            </ICAO>
+        </ATCWaypoint>
+        <ATCWaypoint id="Intercept">
+            <ATCWaypointType>User</ATCWaypointType>
+            <WorldPosition>N28° 8' 17.05",E84° 1' 53.13",+005335.12</WorldPosition>
+            <DepartureFP>NARA1A</DepartureFP>
+            <RunwayNumberFP>12</RunwayNumberFP>
+            <ICAO>
+                <ICAOIdent>Intercept</ICAOIdent>
+            </ICAO>
+        </ATCWaypoint>
+        <ATCWaypoint id="NARAN">
+            <ATCWaypointType>Intersection</ATCWaypointType>
+            <WorldPosition>N27° 40' 46.00",E84° 25' 46.98",+005500.00</WorldPosition>
+            <DepartureFP>NARA1A</DepartureFP>
+            <RunwayNumberFP>12</RunwayNumberFP>
+            <ICAO>
+                <ICAORegion>VN</ICAORegion>
+                <ICAOIdent>NARAN</ICAOIdent>
+            </ICAO>
+        </ATCWaypoint>
+        <ATCWaypoint id="VNBW">
+            <ATCWaypointType>Airport</ATCWaypointType>
+            <WorldPosition>N27° 30' 26.00",E83° 25' 4.91",+000343.00</WorldPosition>
+            <ApproachTypeFP>RNAV</ApproachTypeFP>
+            <RunwayNumberFP>28</RunwayNumberFP>
+            <ICAO>
+                <ICAOIdent>VNBW</ICAOIdent>
+            </ICAO>
+        </ATCWaypoint>
+    </FlightPlan.FlightPlan>
+</SimBase.Document>

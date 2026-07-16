@@ -1,0 +1,109 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<SimBase.Document Type="AceXML" version="1,0">
+    <Descr>AceXML Document</Descr>
+    <FlightPlan.FlightPlan>
+        <Title>VNKT to VNRT</Title>
+        <FPType>IFR</FPType>
+        <RouteType>LowAlt</RouteType>
+        <CruisingAlt>10000</CruisingAlt>
+        <DepartureID>VNKT</DepartureID>
+        <DepartureLLA>N27° 42' 6.39",E85° 21' 33.97",+004328.00</DepartureLLA>
+        <DestinationID>VNRT</DestinationID>
+        <DestinationLLA>N27° 18' 9.31",E86° 33' 3.91",+004498.00</DestinationLLA>
+        <Descr>VNKT, VNRT created by Little Navmap 2.8.12</Descr>
+        <DeparturePosition>GATE 9</DeparturePosition>
+        <DepartureName>Tribhuvan International Airport</DepartureName>
+        <DestinationName>Rumjatar</DestinationName>
+        <AppVersion>
+            <AppVersionMajor>11</AppVersionMajor>
+            <AppVersionBuild>282174</AppVersionBuild>
+        </AppVersion>
+        <ATCWaypoint id="VNKT">
+            <ATCWaypointType>Airport</ATCWaypointType>
+            <WorldPosition>N27° 41' 46.00",E85° 21' 38.01",+004328.00</WorldPosition>
+            <ICAO>
+                <ICAOIdent>VNKT</ICAOIdent>
+            </ICAO>
+        </ATCWaypoint>
+        <ATCWaypoint id="RW20">
+            <ATCWaypointType>User</ATCWaypointType>
+            <WorldPosition>N27° 42' 33.60",E85° 21' 53.96",+010000.00</WorldPosition>
+            <DepartureFP>IGRI1A</DepartureFP>
+            <RunwayNumberFP>20</RunwayNumberFP>
+            <ICAO>
+                <ICAOIdent>RW20</ICAOIdent>
+            </ICAO>
+        </ATCWaypoint>
+        <ATCWaypoint id="KTM">
+            <ATCWaypointType>VOR</ATCWaypointType>
+            <WorldPosition>N27° 40' 25.00",E85° 20' 54.97",+010000.00</WorldPosition>
+            <DepartureFP>IGRI1A</DepartureFP>
+            <RunwayNumberFP>20</RunwayNumberFP>
+            <ICAO>
+                <ICAORegion>VN</ICAORegion>
+                <ICAOIdent>KTM</ICAOIdent>
+            </ICAO>
+        </ATCWaypoint>
+        <ATCWaypoint id="D270D">
+            <ATCWaypointType>Intersection</ATCWaypointType>
+            <WorldPosition>N27° 40' 29.83",E85° 16' 26.35",+010000.00</WorldPosition>
+            <DepartureFP>IGRI1A</DepartureFP>
+            <RunwayNumberFP>20</RunwayNumberFP>
+            <ICAO>
+                <ICAORegion>VN</ICAORegion>
+                <ICAOIdent>D270D</ICAOIdent>
+                <ICAOAirport>VNKT</ICAOAirport>
+            </ICAO>
+        </ATCWaypoint>
+        <ATCWaypoint id="D084D">
+            <ATCWaypointType>Intersection</ATCWaypointType>
+            <WorldPosition>N27° 40' 53.32",E85° 25' 26.00",+010000.00</WorldPosition>
+            <DepartureFP>IGRI1A</DepartureFP>
+            <RunwayNumberFP>20</RunwayNumberFP>
+            <ICAO>
+                <ICAORegion>VN</ICAORegion>
+                <ICAOIdent>D084D</ICAOIdent>
+                <ICAOAirport>VNKT</ICAOAirport>
+            </ICAO>
+        </ATCWaypoint>
+        <ATCWaypoint id="IGRIS">
+            <ATCWaypointType>Intersection</ATCWaypointType>
+            <WorldPosition>N27° 36' 32.01",E85° 37' 19.01",+010000.00</WorldPosition>
+            <DepartureFP>IGRI1A</DepartureFP>
+            <RunwayNumberFP>20</RunwayNumberFP>
+            <ICAO>
+                <ICAORegion>VN</ICAORegion>
+                <ICAOIdent>IGRIS</ICAOIdent>
+            </ICAO>
+        </ATCWaypoint>
+        <ATCWaypoint id="KIMTI">
+            <ATCWaypointType>Intersection</ATCWaypointType>
+            <WorldPosition>N27° 29' 48.00",E86° 16' 3.94",+010000.00</WorldPosition>
+            <ICAO>
+                <ICAORegion>VN</ICAORegion>
+                <ICAOIdent>KIMTI</ICAOIdent>
+            </ICAO>
+        </ATCWaypoint>
+        <ATCWaypoint id="RW353">
+            <ATCWaypointType>User</ATCWaypointType>
+            <WorldPosition>N27° 15' 1.58",E86° 33' 32.15",+010000.00</WorldPosition>
+            <ICAO>
+                <ICAOIdent>RW353</ICAOIdent>
+            </ICAO>
+        </ATCWaypoint>
+        <ATCWaypoint id="RW35">
+            <ATCWaypointType>User</ATCWaypointType>
+            <WorldPosition>N27° 18' 0.00",E86° 33' 5.34",+010000.00</WorldPosition>
+            <ICAO>
+                <ICAOIdent>RW35</ICAOIdent>
+            </ICAO>
+        </ATCWaypoint>
+        <ATCWaypoint id="VNRT">
+            <ATCWaypointType>Airport</ATCWaypointType>
+            <WorldPosition>N27° 18' 13.00",E86° 33' 1.99",+004498.00</WorldPosition>
+            <ICAO>
+                <ICAOIdent>VNRT</ICAOIdent>
+            </ICAO>
+        </ATCWaypoint>
+    </FlightPlan.FlightPlan>
+</SimBase.Document>

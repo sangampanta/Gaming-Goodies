@@ -1,0 +1,193 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+
+<SimBase.Document Type="AceXML" version="1,0">
+    <Descr>AceXML Document</Descr>
+    <FlightPlan.FlightPlan>
+        <Title>VNKT to VIDP</Title>
+        <FPType>IFR</FPType>
+        <RouteType>LowAlt</RouteType>
+        <CruisingAlt>14000.000</CruisingAlt>
+        <DepartureID>VNKT</DepartureID>
+        <DepartureLLA>N27° 41' 46.00",E85° 21' 38.00",+004357.50</DepartureLLA>
+        <DestinationID>VIDP</DestinationID>
+        <DestinationLLA>N28° 34' 7.00",E77° 6' 44.00",+000750.00</DestinationLLA>
+        <Descr>VNKT to VIDP</Descr>
+        <DeparturePosition>20</DeparturePosition>
+        <DepartureName>VNKT</DepartureName>
+        <DestinationName>VIDP</DestinationName>
+        <AppVersion>
+            <AppVersionMajor>11</AppVersionMajor>
+            <AppVersionBuild>282174</AppVersionBuild>
+        </AppVersion>
+        <ATCWaypoint id="VNKT">
+            <ATCWaypointType>Airport</ATCWaypointType>
+            <WorldPosition>N27° 41' 46.00",E85° 21' 38.00",+004357.50</WorldPosition>
+            <SpeedMaxFP>-1</SpeedMaxFP>
+            <ICAO>
+                <ICAOIdent>VNKT</ICAOIdent>
+            </ICAO>
+        </ATCWaypoint>
+        <ATCWaypoint id="KTM">
+            <ATCWaypointType>VOR</ATCWaypointType>
+            <WorldPosition>N27° 40' 25.00",E85° 20' 55.00",+004650.00</WorldPosition>
+            <Alt1FP>4700</Alt1FP>
+            <AltDescFP>AT_OR_ABOVE</AltDescFP>
+            <SpeedMaxFP>-1</SpeedMaxFP>
+            <DepartureFP>DARK1A</DepartureFP>
+            <RunwayNumberFP>20</RunwayNumberFP>
+            <ICAO>
+                <ICAORegion>VN</ICAORegion>
+                <ICAOIdent>KTM</ICAOIdent>
+            </ICAO>
+        </ATCWaypoint>
+        <ATCWaypoint id="D270D">
+            <ATCWaypointType>Intersection</ATCWaypointType>
+            <WorldPosition>N27° 40' 29.82",E85° 16' 26.35",+005450.00</WorldPosition>
+            <Alt1FP>7500</Alt1FP>
+            <AltDescFP>AT_OR_ABOVE</AltDescFP>
+            <SpeedMaxFP>180</SpeedMaxFP>
+            <DepartureFP>DARK1A</DepartureFP>
+            <RunwayNumberFP>20</RunwayNumberFP>
+            <ICAO>
+                <ICAORegion>VN</ICAORegion>
+                <ICAOIdent>D270D</ICAOIdent>
+                <ICAOAirport>VNKT</ICAOAirport>
+            </ICAO>
+        </ATCWaypoint>
+        <ATCWaypoint id="D2">
+            <ATCWaypointType>User</ATCWaypointType>
+            <WorldPosition>N27° 42' 34.21",E85° 13' 29.38",+006100.00</WorldPosition>
+            <Alt1FP>10500</Alt1FP>
+            <AltDescFP>AT_OR_ABOVE</AltDescFP>
+            <SpeedMaxFP>180</SpeedMaxFP>
+            <DepartureFP>DARK1A</DepartureFP>
+            <RunwayNumberFP>20</RunwayNumberFP>
+        </ATCWaypoint>
+        <ATCWaypoint id="D270T">
+            <ATCWaypointType>Intersection</ATCWaypointType>
+            <WorldPosition>N27° 40' 23.16",E84° 58' 23.40",+008800.00</WorldPosition>
+            <SpeedMaxFP>180</SpeedMaxFP>
+            <DepartureFP>DARK1A</DepartureFP>
+            <RunwayNumberFP>20</RunwayNumberFP>
+            <ICAO>
+                <ICAORegion>VN</ICAORegion>
+                <ICAOIdent>D270T</ICAOIdent>
+                <ICAOAirport>VNKT</ICAOAirport>
+            </ICAO>
+        </ATCWaypoint>
+        <ATCWaypoint id="NARAN">
+            <ATCWaypointType>Intersection</ATCWaypointType>
+            <WorldPosition>N27° 40' 46.00",E84° 25' 47.00",+014000.00</WorldPosition>
+            <SpeedMaxFP>180</SpeedMaxFP>
+            <DepartureFP>DARK1A</DepartureFP>
+            <RunwayNumberFP>20</RunwayNumberFP>
+            <ICAO>
+                <ICAORegion>VN</ICAORegion>
+                <ICAOIdent>NARAN</ICAOIdent>
+            </ICAO>
+        </ATCWaypoint>
+        <ATCWaypoint id="JULET">
+            <ATCWaypointType>Intersection</ATCWaypointType>
+            <WorldPosition>N27° 49' 20.00",E83° 40' 30.00",+014000.00</WorldPosition>
+            <Alt1FP>10500</Alt1FP>
+            <AltDescFP>AT_OR_ABOVE</AltDescFP>
+            <SpeedMaxFP>-1</SpeedMaxFP>
+            <ATCAirway>W17</ATCAirway>
+            <ICAO>
+                <ICAORegion>VN</ICAORegion>
+                <ICAOIdent>JULET</ICAOIdent>
+            </ICAO>
+        </ATCWaypoint>
+        <ATCWaypoint id="THARA">
+            <ATCWaypointType>Intersection</ATCWaypointType>
+            <WorldPosition>N27° 57' 20.00",E83° 0' 0.00",+014000.00</WorldPosition>
+            <Alt1FP>10500</Alt1FP>
+            <AltDescFP>AT_OR_ABOVE</AltDescFP>
+            <SpeedMaxFP>-1</SpeedMaxFP>
+            <ATCAirway>W17</ATCAirway>
+            <ICAO>
+                <ICAORegion>VN</ICAORegion>
+                <ICAOIdent>THARA</ICAOIdent>
+            </ICAO>
+        </ATCWaypoint>
+        <ATCWaypoint id="TULSI">
+            <ATCWaypointType>Intersection</ATCWaypointType>
+            <WorldPosition>N28° 6' 42.00",E82° 17' 30.00",+014000.00</WorldPosition>
+            <Alt1FP>6000</Alt1FP>
+            <AltDescFP>AT_OR_ABOVE</AltDescFP>
+            <SpeedMaxFP>-1</SpeedMaxFP>
+            <ATCAirway>W41</ATCAirway>
+            <ICAO>
+                <ICAORegion>VN</ICAORegion>
+                <ICAOIdent>TULSI</ICAOIdent>
+            </ICAO>
+        </ATCWaypoint>
+        <ATCWaypoint id="TIMECRUIS">
+            <ATCWaypointType>User</ATCWaypointType>
+            <WorldPosition>N28° 6' 32.04",E82° 5' 49.37",+014000.00</WorldPosition>
+            <SpeedMaxFP>-1</SpeedMaxFP>
+        </ATCWaypoint>
+        <ATCWaypoint id="NGJ">
+            <ATCWaypointType>VOR</ATCWaypointType>
+            <WorldPosition>N28° 6' 5.36",E81° 39' 3.00",+014000.00</WorldPosition>
+            <SpeedMaxFP>-1</SpeedMaxFP>
+            <ICAO>
+                <ICAORegion>VN</ICAORegion>
+                <ICAOIdent>NGJ</ICAOIdent>
+            </ICAO>
+        </ATCWaypoint>
+        <ATCWaypoint id="TIMEDSCNT">
+            <ATCWaypointType>User</ATCWaypointType>
+            <WorldPosition>N28° 15' 51.58",E80° 25' 53.67",+014000.00</WorldPosition>
+            <SpeedMaxFP>-1</SpeedMaxFP>
+        </ATCWaypoint>
+        <ATCWaypoint id="PUMOT">
+            <ATCWaypointType>Intersection</ATCWaypointType>
+            <WorldPosition>N28° 28' 0.00",E78° 46' 55.00",+014000.00</WorldPosition>
+            <SpeedMaxFP>-1</SpeedMaxFP>
+            <ArrivalFP>PUMO5C</ArrivalFP>
+            <RunwayNumberFP>29</RunwayNumberFP>
+            <ICAO>
+                <ICAORegion>VI</ICAORegion>
+                <ICAOIdent>PUMOT</ICAOIdent>
+            </ICAO>
+        </ATCWaypoint>
+        <ATCWaypoint id="SIBAD">
+            <ATCWaypointType>Intersection</ATCWaypointType>
+            <WorldPosition>N28° 23' 36.20",E77° 42' 29.20",+007400.00</WorldPosition>
+            <Alt1FP>8000</Alt1FP>
+            <AltDescFP>AT_OR_ABOVE</AltDescFP>
+            <SpeedMaxFP>210</SpeedMaxFP>
+            <ArrivalFP>PUMO5C</ArrivalFP>
+            <RunwayNumberFP>29</RunwayNumberFP>
+            <ICAO>
+                <ICAORegion>VI</ICAORegion>
+                <ICAOIdent>SIBAD</ICAOIdent>
+            </ICAO>
+        </ATCWaypoint>
+        <ATCWaypoint id="FE522">
+            <ATCWaypointType>Intersection</ATCWaypointType>
+            <WorldPosition>N28° 27' 53.68",E77° 31' 29.95",+005300.00</WorldPosition>
+            <Alt1FP>4000</Alt1FP>
+            <AltDescFP>AT_OR_ABOVE</AltDescFP>
+            <SpeedMaxFP>190</SpeedMaxFP>
+            <ArrivalFP>PUMO5C</ArrivalFP>
+            <RunwayNumberFP>29</RunwayNumberFP>
+            <ICAO>
+                <ICAORegion>VI</ICAORegion>
+                <ICAOIdent>FE522</ICAOIdent>
+                <ICAOAirport>VIDP</ICAOAirport>
+            </ICAO>
+        </ATCWaypoint>
+        <ATCWaypoint id="VIDP">
+            <ATCWaypointType>Airport</ATCWaypointType>
+            <WorldPosition>N28° 34' 7.00",E77° 6' 44.00",+000750.00</WorldPosition>
+            <SpeedMaxFP>-1</SpeedMaxFP>
+            <ApproachTypeFP>LOCALIZER</ApproachTypeFP>
+            <RunwayNumberFP>29</RunwayNumberFP>
+            <ICAO>
+                <ICAOIdent>VIDP</ICAOIdent>
+            </ICAO>
+        </ATCWaypoint>
+    </FlightPlan.FlightPlan>
+</SimBase.Document>

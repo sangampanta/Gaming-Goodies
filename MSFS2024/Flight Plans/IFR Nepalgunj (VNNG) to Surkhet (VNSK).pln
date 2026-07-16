@@ -1,0 +1,73 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<SimBase.Document Type="AceXML" version="1,0">
+    <Descr>AceXML Document</Descr>
+    <FlightPlan.FlightPlan>
+        <Title>VNNG to VNSK</Title>
+        <FPType>IFR</FPType>
+        <RouteType>LowAlt</RouteType>
+        <CruisingAlt>10000</CruisingAlt>
+        <DepartureID>VNNG</DepartureID>
+        <DepartureLLA>N28° 6' 6.00",E81° 39' 59.00",+000518.00</DepartureLLA>
+        <DestinationID>VNSK</DestinationID>
+        <DestinationLLA>N28° 35' 9.00",E81° 38' 7.00",+002278.00</DestinationLLA>
+        <Descr>VNNG, VNSK</Descr>
+        <DepartureName>Nepalgunj</DepartureName>
+        <DestinationName>Surkhet</DestinationName>
+        <AppVersion>
+            <AppVersionMajor>11</AppVersionMajor>
+            <AppVersionBuild>282174</AppVersionBuild>
+        </AppVersion>
+        <ATCWaypoint id="VNNG">
+            <ATCWaypointType>Airport</ATCWaypointType>
+            <WorldPosition>N28° 6' 6.00",E81° 39' 59.00",+000518.00</WorldPosition>
+            <ICAO>
+                <ICAOIdent>VNNG</ICAOIdent>
+            </ICAO>
+        </ATCWaypoint>
+        <ATCWaypoint id="RW26">
+            <ATCWaypointType>User</ATCWaypointType>
+            <WorldPosition>N28° 6' 16.90",E81° 40' 28.61",+010000.00</WorldPosition>
+        </ATCWaypoint>
+        <ATCWaypoint id="RW263">
+            <ATCWaypointType>User</ATCWaypointType>
+            <WorldPosition>N28° 5' 48.42",E81° 37' 7.15",+010000.00</WorldPosition>
+        </ATCWaypoint>
+        <ATCWaypoint id="BABAI">
+            <ATCWaypointType>Intersection</ATCWaypointType>
+            <WorldPosition>N28° 15' 30.00",E81° 35' 11.00",+010000.00</WorldPosition>
+            <ICAO>
+                <ICAORegion>VN</ICAORegion>
+                <ICAOIdent>BABAI</ICAOIdent>
+                <ICAOAirport>VNNG</ICAOAirport>
+            </ICAO>
+        </ATCWaypoint>
+        <ATCWaypoint id="D340L">
+            <ATCWaypointType>Intersection</ATCWaypointType>
+            <WorldPosition>N28° 17' 23.32",E81° 34' 24.06",+010000.00</WorldPosition>
+            <ICAO>
+                <ICAORegion>VN</ICAORegion>
+                <ICAOIdent>D340L</ICAOIdent>
+                <ICAOAirport>VNNG</ICAOAirport>
+            </ICAO>
+        </ATCWaypoint>
+        <ATCWaypoint id="WP1">
+            <ATCWaypointType>User</ATCWaypointType>
+            <WorldPosition>N28° 30' 35.57",E81° 36' 44.10",+010000.00</WorldPosition>
+        </ATCWaypoint>
+        <ATCWaypoint id="RW023">
+            <ATCWaypointType>User</ATCWaypointType>
+            <WorldPosition>N28° 31' 55.52",E81° 37' 6.82",+010000.00</WorldPosition>
+        </ATCWaypoint>
+        <ATCWaypoint id="RW02">
+            <ATCWaypointType>User</ATCWaypointType>
+            <WorldPosition>N28° 34' 48.74",E81° 38' 2.49",+010000.00</WorldPosition>
+        </ATCWaypoint>
+        <ATCWaypoint id="VNSK">
+            <ATCWaypointType>Airport</ATCWaypointType>
+            <WorldPosition>N28° 35' 9.00",E81° 38' 7.00",+002278.00</WorldPosition>
+            <ICAO>
+                <ICAOIdent>VNSK</ICAOIdent>
+            </ICAO>
+        </ATCWaypoint>
+    </FlightPlan.FlightPlan>
+</SimBase.Document>

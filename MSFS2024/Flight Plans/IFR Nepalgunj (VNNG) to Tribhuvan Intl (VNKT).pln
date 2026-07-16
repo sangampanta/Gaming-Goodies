@@ -1,0 +1,106 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<SimBase.Document Type="AceXML" version="1,0">
+    <Descr>AceXML Document</Descr>
+    <FlightPlan.FlightPlan>
+        <Title>VNNG to VNKT</Title>
+        <FPType>IFR</FPType>
+        <RouteType>LowAlt</RouteType>
+        <CruisingAlt>10000</CruisingAlt>
+        <DepartureID>VNNG</DepartureID>
+        <DepartureLLA>N28° 6' 6.00",E81° 39' 59.00",+000518.00</DepartureLLA>
+        <DestinationID>VNKT</DestinationID>
+        <DestinationLLA>N27° 41' 49.78",E85° 21' 28.53",+004395.00</DestinationLLA>
+        <Descr>VNNG, VNKT</Descr>
+        <DepartureName>Nepalgunj</DepartureName>
+        <DestinationName>Tribhuvan Intl</DestinationName>
+        <AppVersion>
+            <AppVersionMajor>11</AppVersionMajor>
+            <AppVersionBuild>282174</AppVersionBuild>
+        </AppVersion>
+        <ATCWaypoint id="VNNG">
+            <ATCWaypointType>Airport</ATCWaypointType>
+            <WorldPosition>N28° 6' 6.00",E81° 39' 59.00",+000518.00</WorldPosition>
+            <ICAO>
+                <ICAOIdent>VNNG</ICAOIdent>
+            </ICAO>
+        </ATCWaypoint>
+        <ATCWaypoint id="RW08">
+            <ATCWaypointType>User</ATCWaypointType>
+            <WorldPosition>N28° 6' 9.18",E81° 39' 33.95",+000518.00</WorldPosition>
+            <DepartureFP>SIKT1A</DepartureFP>
+            <RunwayNumberFP>8</RunwayNumberFP>
+        </ATCWaypoint>
+        <ATCWaypoint id="User_WP">
+            <ATCWaypointType>User</ATCWaypointType>
+            <WorldPosition>N28° 6' 26.44",E81° 41' 48.62",+001135.02</WorldPosition>
+            <DepartureFP>SIKT1A</DepartureFP>
+            <RunwayNumberFP>8</RunwayNumberFP>
+        </ATCWaypoint>
+        <ATCWaypoint id="SIKTA">
+            <ATCWaypointType>Intersection</ATCWaypointType>
+            <WorldPosition>N28° 6' 20.00",E81° 56' 0.99",+005000.00</WorldPosition>
+            <DepartureFP>SIKT1A</DepartureFP>
+            <RunwayNumberFP>8</RunwayNumberFP>
+            <ICAO>
+                <ICAORegion>VN</ICAORegion>
+                <ICAOIdent>SIKTA</ICAOIdent>
+                <ICAOAirport>VNNG</ICAOAirport>
+            </ICAO>
+        </ATCWaypoint>
+        <ATCWaypoint id="TULSI">
+            <ATCWaypointType>Intersection</ATCWaypointType>
+            <WorldPosition>N28° 6' 42.00",E82° 17' 29.99",+010000.00</WorldPosition>
+            <DepartureFP>SIKT1A</DepartureFP>
+            <RunwayNumberFP>8</RunwayNumberFP>
+            <ICAO>
+                <ICAORegion>VN</ICAORegion>
+                <ICAOIdent>TULSI</ICAOIdent>
+            </ICAO>
+        </ATCWaypoint>
+        <ATCWaypoint id="D213T">
+            <ATCWaypointType>Intersection</ATCWaypointType>
+            <WorldPosition>N27° 23' 39.24",E85° 8' 42.73",+010000.00</WorldPosition>
+            <ICAO>
+                <ICAORegion>VN</ICAORegion>
+                <ICAOIdent>D213T</ICAOIdent>
+                <ICAOAirport>VNKT</ICAOAirport>
+            </ICAO>
+        </ATCWaypoint>
+        <ATCWaypoint id="KT534">
+            <ATCWaypointType>Intersection</ATCWaypointType>
+            <WorldPosition>N27° 24' 23.84",E85° 11' 35.54",+010000.00</WorldPosition>
+            <ICAO>
+                <ICAORegion>VN</ICAORegion>
+                <ICAOIdent>KT534</ICAOIdent>
+                <ICAOAirport>VNKT</ICAOAirport>
+            </ICAO>
+        </ATCWaypoint>
+        <ATCWaypoint id="GURAS">
+            <ATCWaypointType>Intersection</ATCWaypointType>
+            <WorldPosition>N27° 24' 36.00",E85° 13' 46.01",+010000.00</WorldPosition>
+            <ICAO>
+                <ICAORegion>VN</ICAORegion>
+                <ICAOIdent>GURAS</ICAOIdent>
+                <ICAOAirport>VNKT</ICAOAirport>
+            </ICAO>
+        </ATCWaypoint>
+        <ATCWaypoint id="KT532">
+            <ATCWaypointType>Intersection</ATCWaypointType>
+            <WorldPosition>N27° 26' 30.10",E85° 14' 37.86",+009428.77</WorldPosition>
+            <ICAO>
+                <ICAORegion>VN</ICAORegion>
+                <ICAOIdent>KT532</ICAOIdent>
+                <ICAOAirport>VNKT</ICAOAirport>
+            </ICAO>
+        </ATCWaypoint>
+        <ATCWaypoint id="VNKT">
+            <ATCWaypointType>Airport</ATCWaypointType>
+            <WorldPosition>N27° 41' 46.00",E85° 21' 38.01",+004395.00</WorldPosition>
+            <ApproachTypeFP>RNAV</ApproachTypeFP>
+            <RunwayNumberFP>2</RunwayNumberFP>
+            <ICAO>
+                <ICAOIdent>VNKT</ICAOIdent>
+            </ICAO>
+        </ATCWaypoint>
+    </FlightPlan.FlightPlan>
+</SimBase.Document>

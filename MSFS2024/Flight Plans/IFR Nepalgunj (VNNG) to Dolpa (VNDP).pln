@@ -1,0 +1,100 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<SimBase.Document Type="AceXML" version="1,0">
+    <Descr>AceXML Document</Descr>
+    <FlightPlan.FlightPlan>
+        <Title>VNNG to VNDP</Title>
+        <FPType>IFR</FPType>
+        <RouteType>LowAlt</RouteType>
+        <CruisingAlt>10000</CruisingAlt>
+        <DepartureID>VNNG</DepartureID>
+        <DepartureLLA>N28° 6' 6.00",E81° 39' 59.00",+000518.00</DepartureLLA>
+        <DestinationID>VNDP</DestinationID>
+        <DestinationLLA>N28° 59' 9.00",E82° 49' 9.01",+008212.00</DestinationLLA>
+        <Descr>VNNG, VNDP</Descr>
+        <DepartureName>Nepalgunj</DepartureName>
+        <DestinationName>Dolpa</DestinationName>
+        <AppVersion>
+            <AppVersionMajor>11</AppVersionMajor>
+            <AppVersionBuild>282174</AppVersionBuild>
+        </AppVersion>
+        <ATCWaypoint id="VNNG">
+            <ATCWaypointType>Airport</ATCWaypointType>
+            <WorldPosition>N28° 6' 6.00",E81° 39' 59.00",+000518.00</WorldPosition>
+            <ICAO>
+                <ICAOIdent>VNNG</ICAOIdent>
+            </ICAO>
+        </ATCWaypoint>
+        <ATCWaypoint id="RW08">
+            <ATCWaypointType>User</ATCWaypointType>
+            <WorldPosition>N28° 6' 9.18",E81° 39' 33.95",+000518.00</WorldPosition>
+        </ATCWaypoint>
+        <ATCWaypoint id="RW083">
+            <ATCWaypointType>User</ATCWaypointType>
+            <WorldPosition>N28° 6' 37.60",E81° 42' 55.42",+001492.21</WorldPosition>
+        </ATCWaypoint>
+        <ATCWaypoint id="JUNGE">
+            <ATCWaypointType>Intersection</ATCWaypointType>
+            <WorldPosition>N28° 12' 38.00",E81° 50' 25.99",+004396.80</WorldPosition>
+            <ICAO>
+                <ICAORegion>VN</ICAORegion>
+                <ICAOIdent>JUNGE</ICAOIdent>
+                <ICAOAirport>VNNG</ICAOAirport>
+            </ICAO>
+        </ATCWaypoint>
+        <ATCWaypoint id="WP1">
+            <ATCWaypointType>User</ATCWaypointType>
+            <WorldPosition>N28° 50' 31.08",E82° 23' 22.62",+010000.00</WorldPosition>
+        </ATCWaypoint>
+        <ATCWaypoint id="WP2">
+            <ATCWaypointType>User</ATCWaypointType>
+            <WorldPosition>N28° 52' 29.07",E82° 28' 58.81",+010000.00</WorldPosition>
+        </ATCWaypoint>
+        <ATCWaypoint id="WP3">
+            <ATCWaypointType>User</ATCWaypointType>
+            <WorldPosition>N28° 55' 46.00",E82° 30' 16.67",+010000.00</WorldPosition>
+        </ATCWaypoint>
+        <ATCWaypoint id="WP4">
+            <ATCWaypointType>User</ATCWaypointType>
+            <WorldPosition>N28° 57' 56.86",E82° 31' 16.03",+010000.00</WorldPosition>
+        </ATCWaypoint>
+        <ATCWaypoint id="WP5">
+            <ATCWaypointType>User</ATCWaypointType>
+            <WorldPosition>N28° 59' 42.82",E82° 33' 45.55",+010000.00</WorldPosition>
+        </ATCWaypoint>
+        <ATCWaypoint id="WP6">
+            <ATCWaypointType>User</ATCWaypointType>
+            <WorldPosition>N28° 59' 30.93",E82° 36' 18.81",+010000.00</WorldPosition>
+        </ATCWaypoint>
+        <ATCWaypoint id="WP7">
+            <ATCWaypointType>User</ATCWaypointType>
+            <WorldPosition>N28° 59' 37.42",E82° 39' 13.08",+010000.00</WorldPosition>
+        </ATCWaypoint>
+        <ATCWaypoint id="WP8">
+            <ATCWaypointType>User</ATCWaypointType>
+            <WorldPosition>N29° 0' 36.87",E82° 41' 52.52",+010000.00</WorldPosition>
+        </ATCWaypoint>
+        <ATCWaypoint id="WP9">
+            <ATCWaypointType>User</ATCWaypointType>
+            <WorldPosition>N29° 1' 24.43",E82° 44' 43.05",+010000.00</WorldPosition>
+        </ATCWaypoint>
+        <ATCWaypoint id="WP10">
+            <ATCWaypointType>User</ATCWaypointType>
+            <WorldPosition>N29° 1' 33.89",E82° 46' 25.03",+009509.15</WorldPosition>
+        </ATCWaypoint>
+        <ATCWaypoint id="IF16">
+            <ATCWaypointType>User</ATCWaypointType>
+            <WorldPosition>N29° 1' 47.57",E82° 47' 12.39",+009265.51</WorldPosition>
+        </ATCWaypoint>
+        <ATCWaypoint id="RW16">
+            <ATCWaypointType>User</ATCWaypointType>
+            <WorldPosition>N28° 59' 16.23",E82° 49' 3.05",+008261.81</WorldPosition>
+        </ATCWaypoint>
+        <ATCWaypoint id="VNDP">
+            <ATCWaypointType>Airport</ATCWaypointType>
+            <WorldPosition>N28° 59' 9.00",E82° 49' 9.01",+008212.00</WorldPosition>
+            <ICAO>
+                <ICAOIdent>VNDP</ICAOIdent>
+            </ICAO>
+        </ATCWaypoint>
+    </FlightPlan.FlightPlan>
+</SimBase.Document>

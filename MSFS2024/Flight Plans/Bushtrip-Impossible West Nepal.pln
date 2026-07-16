@@ -1,0 +1,266 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<SimBase.Document Type="AceXML" version="1,0">
+    <Descr>AceXML Document</Descr>
+    <FlightPlan.FlightPlan>
+        <Title>VNBW to VNBW</Title>
+        <FPType>IFR</FPType>
+        <RouteType>LowAlt</RouteType>
+        <CruisingAlt>10000</CruisingAlt>
+        <DepartureID>VNBW</DepartureID>
+        <DepartureLLA>N27° 30' 22.59",E83° 25' 13.67",+000344.00</DepartureLLA>
+        <DestinationID>VNBW</DestinationID>
+        <DestinationLLA>N27° 30' 26.00",E83° 25' 4.99",+000344.00</DestinationLLA>
+        <Descr>VNBW, VNBW</Descr>
+        <DeparturePosition>PARKING 8</DeparturePosition>
+        <DepartureName>Bhairahawa</DepartureName>
+        <DestinationName>Bhairahawa</DestinationName>
+        <AppVersion>
+            <AppVersionMajor>11</AppVersionMajor>
+            <AppVersionBuild>282174</AppVersionBuild>
+        </AppVersion>
+        <ATCWaypoint id="VNBW">
+            <ATCWaypointType>Airport</ATCWaypointType>
+            <WorldPosition>N27° 30' 26.00",E83° 25' 4.99",+000344.00</WorldPosition>
+            <ICAO>
+                <ICAOIdent>VNBW</ICAOIdent>
+            </ICAO>
+        </ATCWaypoint>
+        <ATCWaypoint id="WP1">
+            <ATCWaypointType>User</ATCWaypointType>
+            <WorldPosition>N27° 30' 24.18",E83° 24' 31.51",+000507.73</WorldPosition>
+        </ATCWaypoint>
+        <ATCWaypoint id="FD10">
+            <ATCWaypointType>Intersection</ATCWaypointType>
+            <WorldPosition>N27° 30' 58.95",E83° 20' 24.73",+001727.31</WorldPosition>
+            <ICAO>
+                <ICAORegion>VN</ICAORegion>
+                <ICAOIdent>FD10</ICAOIdent>
+                <ICAOAirport>VNBW</ICAOAirport>
+            </ICAO>
+        </ATCWaypoint>
+        <ATCWaypoint id="TINAU">
+            <ATCWaypointType>Intersection</ATCWaypointType>
+            <WorldPosition>N27° 35' 12.49",E83° 16' 13.20",+003585.49</WorldPosition>
+            <ICAO>
+                <ICAORegion>VN</ICAORegion>
+                <ICAOIdent>TINAU</ICAOIdent>
+                <ICAOAirport>VNBW</ICAOAirport>
+            </ICAO>
+        </ATCWaypoint>
+        <ATCWaypoint id="Resunga AP">
+            <ATCWaypointType>User</ATCWaypointType>
+            <WorldPosition>N27° 57' 50.70",E83° 17' 41.36",+010000.00</WorldPosition>
+        </ATCWaypoint>
+        <ATCWaypoint id="WP2">
+            <ATCWaypointType>User</ATCWaypointType>
+            <WorldPosition>N28° 1' 16.75",E83° 15' 20.05",+010000.00</WorldPosition>
+        </ATCWaypoint>
+        <ATCWaypoint id="VNRG">
+            <ATCWaypointType>Airport</ATCWaypointType>
+            <WorldPosition>N28° 1' 24.26",E83° 15' 15.68",+010000.00</WorldPosition>
+            <ICAO>
+                <ICAOIdent>VNRG</ICAOIdent>
+            </ICAO>
+        </ATCWaypoint>
+        <ATCWaypoint id="PUTAN">
+            <ATCWaypointType>Intersection</ATCWaypointType>
+            <WorldPosition>N28° 8' 40.00",E83° 0' 0.00",+010000.00</WorldPosition>
+            <ICAO>
+                <ICAORegion>VN</ICAORegion>
+                <ICAOIdent>PUTAN</ICAOIdent>
+            </ICAO>
+        </ATCWaypoint>
+        <ATCWaypoint id="Rolpa APR">
+            <ATCWaypointType>User</ATCWaypointType>
+            <WorldPosition>N28° 17' 20.27",E82° 49' 24.11",+010000.00</WorldPosition>
+        </ATCWaypoint>
+        <ATCWaypoint id="WP3">
+            <ATCWaypointType>User</ATCWaypointType>
+            <WorldPosition>N28° 16' 3.34",E82° 45' 26.94",+010000.00</WorldPosition>
+        </ATCWaypoint>
+        <ATCWaypoint id="VNRP">
+            <ATCWaypointType>Airport</ATCWaypointType>
+            <WorldPosition>N28° 16' 2.15",E82° 45' 23.07",+010000.00</WorldPosition>
+            <ICAO>
+                <ICAOIdent>VNRP</ICAOIdent>
+            </ICAO>
+        </ATCWaypoint>
+        <ATCWaypoint id="Dhorpatan">
+            <ATCWaypointType>User</ATCWaypointType>
+            <WorldPosition>N28° 31' 2.18",E82° 57' 36.66",+010000.00</WorldPosition>
+        </ATCWaypoint>
+        <ATCWaypoint id="WP4">
+            <ATCWaypointType>User</ATCWaypointType>
+            <WorldPosition>N28° 29' 32.93",E83° 2' 58.47",+010000.00</WorldPosition>
+        </ATCWaypoint>
+        <ATCWaypoint id="VNDR">
+            <ATCWaypointType>Airport</ATCWaypointType>
+            <WorldPosition>N28° 29' 31.15",E83° 3' 5.56",+010000.00</WorldPosition>
+            <ICAO>
+                <ICAOIdent>VNDR</ICAOIdent>
+            </ICAO>
+        </ATCWaypoint>
+        <ATCWaypoint id="Baglung AP">
+            <ATCWaypointType>User</ATCWaypointType>
+            <WorldPosition>N28° 7' 11.40",E83° 38' 54.27",+010000.00</WorldPosition>
+        </ATCWaypoint>
+        <ATCWaypoint id="WP5">
+            <ATCWaypointType>User</ATCWaypointType>
+            <WorldPosition>N28° 12' 38.87",E83° 39' 56.09",+010000.00</WorldPosition>
+        </ATCWaypoint>
+        <ATCWaypoint id="VNBL">
+            <ATCWaypointType>Airport</ATCWaypointType>
+            <WorldPosition>N28° 12' 48.62",E83° 39' 58.04",+010000.00</WorldPosition>
+            <ICAO>
+                <ICAOIdent>VNBL</ICAOIdent>
+            </ICAO>
+        </ATCWaypoint>
+        <ATCWaypoint id="Pokhara AP">
+            <ATCWaypointType>User</ATCWaypointType>
+            <WorldPosition>N28° 13' 36.82",E84° 0' 21.95",+010000.00</WorldPosition>
+        </ATCWaypoint>
+        <ATCWaypoint id="WP6">
+            <ATCWaypointType>User</ATCWaypointType>
+            <WorldPosition>N28° 12' 21.49",E83° 59' 10.51",+010000.00</WorldPosition>
+        </ATCWaypoint>
+        <ATCWaypoint id="PHR">
+            <ATCWaypointType>VOR</ATCWaypointType>
+            <WorldPosition>N28° 12' 3.00",E83° 59' 5.01",+010000.00</WorldPosition>
+            <ICAO>
+                <ICAORegion>VN</ICAORegion>
+                <ICAOIdent>PHR</ICAOIdent>
+            </ICAO>
+        </ATCWaypoint>
+        <ATCWaypoint id="Dosalle">
+            <ATCWaypointType>User</ATCWaypointType>
+            <WorldPosition>N28° 26' 46.88",E83° 36' 59.46",+010000.00</WorldPosition>
+        </ATCWaypoint>
+        <ATCWaypoint id="Nurikot">
+            <ATCWaypointType>User</ATCWaypointType>
+            <WorldPosition>N28° 40' 42.74",E83° 36' 23.97",+010000.00</WorldPosition>
+        </ATCWaypoint>
+        <ATCWaypoint id="Jomsom APR">
+            <ATCWaypointType>User</ATCWaypointType>
+            <WorldPosition>N28° 45' 39.74",E83° 41' 7.14",+010000.00</WorldPosition>
+        </ATCWaypoint>
+        <ATCWaypoint id="WP7">
+            <ATCWaypointType>User</ATCWaypointType>
+            <WorldPosition>N28° 46' 42.54",E83° 43' 11.59",+010000.00</WorldPosition>
+        </ATCWaypoint>
+        <ATCWaypoint id="VNJS">
+            <ATCWaypointType>Airport</ATCWaypointType>
+            <WorldPosition>N28° 46' 52.77",E83° 43' 27.14",+010000.00</WorldPosition>
+            <ICAO>
+                <ICAOIdent>VNJS</ICAOIdent>
+            </ICAO>
+        </ATCWaypoint>
+        <ATCWaypoint id="Lo Manthan">
+            <ATCWaypointType>User</ATCWaypointType>
+            <WorldPosition>N29° 11' 21.61",E83° 55' 52.94",+010000.00</WorldPosition>
+        </ATCWaypoint>
+        <ATCWaypoint id="Manang APR">
+            <ATCWaypointType>User</ATCWaypointType>
+            <WorldPosition>N28° 39' 46.90",E84° 0' 51.42",+010000.00</WorldPosition>
+        </ATCWaypoint>
+        <ATCWaypoint id="WP8">
+            <ATCWaypointType>User</ATCWaypointType>
+            <WorldPosition>N28° 38' 34.38",E84° 4' 56.96",+010000.00</WorldPosition>
+        </ATCWaypoint>
+        <ATCWaypoint id="Gorkha APR">
+            <ATCWaypointType>User</ATCWaypointType>
+            <WorldPosition>N28° 5' 43.10",E84° 29' 11.50",+010000.00</WorldPosition>
+        </ATCWaypoint>
+        <ATCWaypoint id="WP9">
+            <ATCWaypointType>User</ATCWaypointType>
+            <WorldPosition>N28° 2' 35.13",E84° 28' 3.38",+010000.00</WorldPosition>
+        </ATCWaypoint>
+        <ATCWaypoint id="VNGK">
+            <ATCWaypointType>Airport</ATCWaypointType>
+            <WorldPosition>N28° 2' 17.82",E84° 27' 58.19",+010000.00</WorldPosition>
+            <ICAO>
+                <ICAOIdent>VNGK</ICAOIdent>
+            </ICAO>
+        </ATCWaypoint>
+        <ATCWaypoint id="Bharatpur">
+            <ATCWaypointType>User</ATCWaypointType>
+            <WorldPosition>N27° 46' 19.34",E84° 21' 58.77",+010000.00</WorldPosition>
+        </ATCWaypoint>
+        <ATCWaypoint id="WP10">
+            <ATCWaypointType>User</ATCWaypointType>
+            <WorldPosition>N27° 41' 6.77",E84° 25' 23.17",+010000.00</WorldPosition>
+        </ATCWaypoint>
+        <ATCWaypoint id="VNBP">
+            <ATCWaypointType>Airport</ATCWaypointType>
+            <WorldPosition>N27° 40' 41.00",E84° 25' 46.00",+010000.00</WorldPosition>
+            <ICAO>
+                <ICAOIdent>VNBP</ICAOIdent>
+            </ICAO>
+        </ATCWaypoint>
+        <ATCWaypoint id="Meghauli A">
+            <ATCWaypointType>User</ATCWaypointType>
+            <WorldPosition>N27° 37' 9.15",E84° 21' 51.19",+010000.00</WorldPosition>
+        </ATCWaypoint>
+        <ATCWaypoint id="VNMG">
+            <ATCWaypointType>Airport</ATCWaypointType>
+            <WorldPosition>N27° 34' 38.82",E84° 13' 44.66",+010000.00</WorldPosition>
+            <ICAO>
+                <ICAOIdent>VNMG</ICAOIdent>
+            </ICAO>
+        </ATCWaypoint>
+        <ATCWaypoint id="CD28Z">
+            <ATCWaypointType>Intersection</ATCWaypointType>
+            <WorldPosition>N27° 29' 5.89",E83° 33' 44.45",+002920.50</WorldPosition>
+            <ICAO>
+                <ICAORegion>VN</ICAORegion>
+                <ICAOIdent>CD28Z</ICAOIdent>
+                <ICAOAirport>VNBW</ICAOAirport>
+            </ICAO>
+        </ATCWaypoint>
+        <ATCWaypoint id="50VOR">
+            <ATCWaypointType>Intersection</ATCWaypointType>
+            <WorldPosition>N27° 29' 24.82",E83° 31' 31.19",+002261.64</WorldPosition>
+            <ICAO>
+                <ICAORegion>VN</ICAORegion>
+                <ICAOIdent>50VOR</ICAOIdent>
+                <ICAOAirport>VNBW</ICAOAirport>
+            </ICAO>
+        </ATCWaypoint>
+        <ATCWaypoint id="FD28Z">
+            <ATCWaypointType>Intersection</ATCWaypointType>
+            <WorldPosition>N27° 29' 43.72",E83° 29' 17.92",+001602.84</WorldPosition>
+            <ICAO>
+                <ICAORegion>VN</ICAORegion>
+                <ICAOIdent>FD28Z</ICAOIdent>
+                <ICAOAirport>VNBW</ICAOAirport>
+            </ICAO>
+        </ATCWaypoint>
+        <ATCWaypoint id="D099A">
+            <ATCWaypointType>Intersection</ATCWaypointType>
+            <WorldPosition>N27° 30' 2.67",E83° 27' 4.66",+000944.02</WorldPosition>
+            <ICAO>
+                <ICAORegion>VN</ICAORegion>
+                <ICAOIdent>D099A</ICAOIdent>
+                <ICAOAirport>VNBW</ICAOAirport>
+            </ICAO>
+        </ATCWaypoint>
+        <ATCWaypoint id="BWA">
+            <ATCWaypointType>VOR</ATCWaypointType>
+            <WorldPosition>N27° 30' 12.00",E83° 25' 58.00",+000614.61</WorldPosition>
+            <ICAO>
+                <ICAORegion>VN</ICAORegion>
+                <ICAOIdent>BWA</ICAOIdent>
+            </ICAO>
+        </ATCWaypoint>
+        <ATCWaypoint id="WP11">
+            <ATCWaypointType>User</ATCWaypointType>
+            <WorldPosition>N27° 30' 13.33",E83° 25' 47.78",+000564.21</WorldPosition>
+        </ATCWaypoint>
+        <ATCWaypoint id="VNBW">
+            <ATCWaypointType>Airport</ATCWaypointType>
+            <WorldPosition>N27° 30' 26.00",E83° 25' 4.99",+000344.00</WorldPosition>
+            <ICAO>
+                <ICAOIdent>VNBW</ICAOIdent>
+            </ICAO>
+        </ATCWaypoint>
+    </FlightPlan.FlightPlan>
+</SimBase.Document>

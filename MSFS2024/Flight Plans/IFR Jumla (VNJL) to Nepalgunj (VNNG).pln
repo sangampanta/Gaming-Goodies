@@ -1,0 +1,58 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<SimBase.Document Type="AceXML" version="1,0">
+    <Descr>AceXML Document</Descr>
+    <FlightPlan.FlightPlan>
+        <Title>VNJL to VNNG</Title>
+        <FPType>IFR</FPType>
+        <RouteType>LowAlt</RouteType>
+        <CruisingAlt>10000</CruisingAlt>
+        <DepartureID>VNJL</DepartureID>
+        <DepartureLLA>N29° 16' 26.00",E82° 11' 22.99",+007792.00</DepartureLLA>
+        <DestinationID>VNNG</DestinationID>
+        <DestinationLLA>N28° 6' 6.00",E81° 39' 59.00",+000518.00</DestinationLLA>
+        <Descr>VNJL, VNNG</Descr>
+        <DepartureName>Jumla</DepartureName>
+        <DestinationName>Nepalgunj</DestinationName>
+        <AppVersion>
+            <AppVersionMajor>11</AppVersionMajor>
+            <AppVersionBuild>282174</AppVersionBuild>
+        </AppVersion>
+        <ATCWaypoint id="VNJL">
+            <ATCWaypointType>Airport</ATCWaypointType>
+            <WorldPosition>N29° 16' 26.00",E82° 11' 22.99",+007792.00</WorldPosition>
+            <ICAO>
+                <ICAOIdent>VNJL</ICAOIdent>
+            </ICAO>
+        </ATCWaypoint>
+        <ATCWaypoint id="RW27">
+            <ATCWaypointType>User</ATCWaypointType>
+            <WorldPosition>N29° 16' 28.74",E82° 11' 48.45",+007792.00</WorldPosition>
+        </ATCWaypoint>
+        <ATCWaypoint id="RW273">
+            <ATCWaypointType>User</ATCWaypointType>
+            <WorldPosition>N29° 16' 24.27",E82° 8' 22.19",+008764.19</WorldPosition>
+        </ATCWaypoint>
+        <ATCWaypoint id="WP1">
+            <ATCWaypointType>User</ATCWaypointType>
+            <WorldPosition>N29° 15' 13.51",E82° 7' 33.65",+009209.77</WorldPosition>
+        </ATCWaypoint>
+        <ATCWaypoint id="WP2">
+            <ATCWaypointType>User</ATCWaypointType>
+            <WorldPosition>N29° 14' 28.76",E82° 5' 16.46",+009900.38</WorldPosition>
+        </ATCWaypoint>
+        <ATCWaypoint id="WP3">
+            <ATCWaypointType>User</ATCWaypointType>
+            <WorldPosition>N29° 13' 53.71",E82° 1' 43.27",+010000.00</WorldPosition>
+        </ATCWaypoint>
+        <ATCWaypoint id="VNNG">
+            <ATCWaypointType>Airport</ATCWaypointType>
+            <WorldPosition>N28° 6' 6.00",E81° 39' 59.00",+000518.00</WorldPosition>
+            <SuffixFP>Z</SuffixFP>
+            <ApproachTypeFP>VORDME</ApproachTypeFP>
+            <RunwayNumberFP>26</RunwayNumberFP>
+            <ICAO>
+                <ICAOIdent>VNNG</ICAOIdent>
+            </ICAO>
+        </ATCWaypoint>
+    </FlightPlan.FlightPlan>
+</SimBase.Document>

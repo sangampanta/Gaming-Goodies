@@ -1,0 +1,89 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<SimBase.Document Type="AceXML" version="1,0">
+    <Descr>AceXML Document</Descr>
+    <FlightPlan.FlightPlan>
+        <Title>LPPT to LPPR</Title>
+        <FPType>IFR</FPType>
+        <RouteType>LowAlt</RouteType>
+        <CruisingAlt>10000</CruisingAlt>
+        <DepartureID>LPPT</DepartureID>
+        <DepartureLLA>N38° 46' 27.00",W9° 8' 3.00",+000374.00</DepartureLLA>
+        <DestinationID>LPPR</DestinationID>
+        <DestinationLLA>N41° 14' 7.99",W8° 40' 41.00",+000227.00</DestinationLLA>
+        <Descr>LPPT, LPPR</Descr>
+        <DepartureName>Lisbon</DepartureName>
+        <DestinationName>Francisco Sa Carneiro</DestinationName>
+        <AppVersion>
+            <AppVersionMajor>11</AppVersionMajor>
+            <AppVersionBuild>282174</AppVersionBuild>
+        </AppVersion>
+        <ATCWaypoint id="LPPT">
+            <ATCWaypointType>Airport</ATCWaypointType>
+            <WorldPosition>N38° 46' 27.00",W9° 8' 3.00",+000374.00</WorldPosition>
+            <ICAO>
+                <ICAOIdent>LPPT</ICAOIdent>
+            </ICAO>
+        </ATCWaypoint>
+        <ATCWaypoint id="LIS">
+            <ATCWaypointType>VOR</ATCWaypointType>
+            <WorldPosition>N38° 53' 15.90",W9° 9' 46.10",+002743.31</WorldPosition>
+            <ICAO>
+                <ICAORegion>LP</ICAORegion>
+                <ICAOIdent>LIS</ICAOIdent>
+            </ICAO>
+        </ATCWaypoint>
+        <ATCWaypoint id="ABLEG">
+            <ATCWaypointType>Intersection</ATCWaypointType>
+            <WorldPosition>N40° 43' 22.00",W8° 25' 52.00",+010000.00</WorldPosition>
+            <ArrivalFP>ABLE3C</ArrivalFP>
+            <RunwayNumberFP>35</RunwayNumberFP>
+            <ICAO>
+                <ICAORegion>LP</ICAORegion>
+                <ICAOIdent>ABLEG</ICAOIdent>
+                <ICAOAirport>LPPR</ICAOAirport>
+            </ICAO>
+        </ATCWaypoint>
+        <ATCWaypoint id="PR636">
+            <ATCWaypointType>Intersection</ATCWaypointType>
+            <WorldPosition>N41° 0' 12.00",W8° 28' 56.00",+007205.29</WorldPosition>
+            <ArrivalFP>ABLE3C</ArrivalFP>
+            <RunwayNumberFP>35</RunwayNumberFP>
+            <ICAO>
+                <ICAORegion>LP</ICAORegion>
+                <ICAOIdent>PR636</ICAOIdent>
+                <ICAOAirport>LPPR</ICAOAirport>
+            </ICAO>
+        </ATCWaypoint>
+        <ATCWaypoint id="PR652">
+            <ATCWaypointType>Intersection</ATCWaypointType>
+            <WorldPosition>N40° 59' 2.99",W8° 36' 43.00",+005234.09</WorldPosition>
+            <ArrivalFP>ABLE3C</ArrivalFP>
+            <RunwayNumberFP>35</RunwayNumberFP>
+            <ICAO>
+                <ICAORegion>LP</ICAORegion>
+                <ICAOIdent>PR652</ICAOIdent>
+                <ICAOAirport>LPPR</ICAOAirport>
+            </ICAO>
+        </ATCWaypoint>
+        <ATCWaypoint id="XAPIM">
+            <ATCWaypointType>Intersection</ATCWaypointType>
+            <WorldPosition>N41° 4' 41.00",W8° 38' 12.00",+003342.81</WorldPosition>
+            <ArrivalFP>ABLE3C</ArrivalFP>
+            <RunwayNumberFP>35</RunwayNumberFP>
+            <ICAO>
+                <ICAORegion>LP</ICAORegion>
+                <ICAOIdent>XAPIM</ICAOIdent>
+                <ICAOAirport>LPPR</ICAOAirport>
+            </ICAO>
+        </ATCWaypoint>
+        <ATCWaypoint id="LPPR">
+            <ATCWaypointType>Airport</ATCWaypointType>
+            <WorldPosition>N41° 14' 7.99",W8° 40' 41.00",+000227.00</WorldPosition>
+            <ApproachTypeFP>RNAV</ApproachTypeFP>
+            <RunwayNumberFP>35</RunwayNumberFP>
+            <ICAO>
+                <ICAOIdent>LPPR</ICAOIdent>
+            </ICAO>
+        </ATCWaypoint>
+    </FlightPlan.FlightPlan>
+</SimBase.Document>
